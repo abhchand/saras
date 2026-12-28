@@ -11,6 +11,7 @@
   --color-lavender: #e3daf6;
   --color-green: #1e8449;
   --color-red: #c62828;
+  --color-red-dark: #9f1d1d;
 
   /* Color roles */
   --color-background: var(--color-off-white);

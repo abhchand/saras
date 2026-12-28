@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react';
-import { Button } from '../Button/Button';
+import { CloseButton } from '../CloseButton/CloseButton';
 import styles from './Dialog.module.css';
 
 interface DialogProps {
@@ -39,9 +39,7 @@ export function Dialog({ title, onClose, children }: DialogProps) {
       <div className={styles.content}>
         <div className={styles.header}>
           <h2>{title}</h2>
-          <Button variant="outline" onClick={onClose}>
-            Close
-          </Button>
+          <CloseButton variant="red" onClick={onClose} />
         </div>
         {children}
       </div>

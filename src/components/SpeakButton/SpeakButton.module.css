@@ -1,0 +1,31 @@
+.speak {
+  display: grid;
+  place-items: center;
+  min-width: var(--size-touch-target);
+  padding: 0;
+  background: var(--color-lavender);
+  border: 0;
+  cursor: pointer;
+}
+
+.speak:hover {
+  background: var(--color-cyan);
+}
+
+.speaking,
+.speaking:hover {
+  background: var(--color-yellow);
+}
+
+.speak svg {
+  width: 26px;
+  fill: none;
+  stroke: var(--color-purple);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.6px;
+}
+
+.speak .speaker {
+  fill: var(--color-purple);
+}

@@ -4,7 +4,46 @@
   gap: var(--space-sm);
 }
 
-/* Leaves room for the longest names on phones. */
-.choices > * {
+.choice {
+  display: flex;
+  min-height: var(--size-touch-target);
+  border: var(--size-border) solid var(--color-purple);
+  border-radius: var(--radius-pill);
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
   padding: 0 var(--space-xs);
+  color: var(--color-text);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-heading);
+  background: none;
+  border: 0;
+  border-radius: var(--radius-pill) 0 0 var(--radius-pill);
+  cursor: pointer;
+}
+
+/* There is no speaker beside it in a browser that can't speak. */
+.name:last-child {
+  border-radius: var(--radius-pill);
+}
+
+.name:hover {
+  background: var(--color-lavender);
+}
+
+.choice > .speak {
+  flex: none;
+  width: 3.5rem;
+  border-left: var(--size-border) solid var(--color-purple);
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
+}
+
+/* The longest names don't fit beside a speaker in half a phone's width. */
+@media (width <= 600px) {
+  .choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

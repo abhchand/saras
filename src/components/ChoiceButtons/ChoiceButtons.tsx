@@ -1,4 +1,5 @@
-import { Button } from '../Button/Button';
+import { stopSpeaking } from '../../lib/speech';
+import { SpeakButton } from '../SpeakButton/SpeakButton';
 import styles from './ChoiceButtons.module.css';
 
 interface ChoiceButtonsProps {
@@ -8,7 +9,7 @@ interface ChoiceButtonsProps {
   onChoose: (choice: string) => void;
 }
 
-/** A grid of answers to pick one from. */
+/** A grid of answers to pick one from, each with a speaker to hear it first. */
 export function ChoiceButtons({
   label,
   choices,
@@ -17,13 +18,19 @@ export function ChoiceButtons({
   return (
     <div className={styles.choices} role="group" aria-label={label}>
       {choices.map((choice) => (
-        <Button
-          key={choice}
-          variant="outline"
-          onClick={() => onChoose(choice)}
-        >
-          {choice}
-        </Button>
+        <div key={choice} className={styles.choice}>
+          <button
+            type="button"
+            className={styles.name}
+            onClick={() => {
+              stopSpeaking();
+              onChoose(choice);
+            }}
+          >
+            {choice}
+          </button>
+          <SpeakButton className={styles.speak} text={choice} />
+        </div>
       ))}
     </div>
   );

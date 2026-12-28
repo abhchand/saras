@@ -88,25 +88,6 @@
   color: var(--color-wrong);
 }
 
-.close {
-  display: grid;
-  place-items: center;
-  width: var(--size-touch-target);
-  height: var(--size-touch-target);
-  padding: 0;
-  background: none;
-  border: 0;
-  border-radius: var(--radius-pill);
-  cursor: pointer;
-}
-
-.close svg {
-  width: 18px;
-  stroke: var(--color-purple);
-  stroke-linecap: round;
-  stroke-width: 3px;
-}
-
 .bouncing {
   animation: bounce var(--duration-bounce) ease-out;
 }

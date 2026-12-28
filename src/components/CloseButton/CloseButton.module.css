@@ -1,0 +1,32 @@
+.close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--size-touch-target);
+  height: var(--size-touch-target);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.close svg {
+  width: 18px;
+  stroke: currentcolor;
+  stroke-linecap: round;
+  stroke-width: 3px;
+}
+
+.plain {
+  color: var(--color-purple);
+  background: none;
+}
+
+.red {
+  color: var(--color-text-inverse);
+  background: var(--color-red);
+}
+
+.red:hover {
+  background: var(--color-red-dark);
+}

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { AnswerForm } from '../../components';
+import { AnswerForm, CloseButton } from '../../components';
 import styles from './FillInTheMapPage.module.css';
 
 interface AnswerPopupProps {
@@ -30,16 +30,7 @@ export function AnswerPopup({ onAnswer, onClose }: AnswerPopupProps) {
         <p className={isWrong ? styles.tryAgain : undefined} role="status">
           {isWrong ? 'Not quite. Try again!' : 'Which state is this?'}
         </p>
-        <button
-          type="button"
-          className={styles.close}
-          aria-label="Close"
-          onClick={onClose}
-        >
-          <svg viewBox="0 0 18 18" aria-hidden="true">
-            <path d="M3 3L15 15M15 3L3 15" />
-          </svg>
-        </button>
+        <CloseButton onClick={onClose} />
       </div>
       <AnswerForm
         label="Type its name"

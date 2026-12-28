@@ -13,6 +13,7 @@ export function HomePage() {
         <div className={styles.intro}>
           <div className={styles.titles}>
             <Logo />
+            <p className={styles.tagline}>Learning games for curious kids</p>
             <h1 className={styles.title}>What do you want to learn today?</h1>
           </div>
           <img className={styles.hero} src={hero} alt="" />

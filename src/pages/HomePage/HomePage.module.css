@@ -10,6 +10,11 @@
   min-width: 0;
 }
 
+.tagline {
+  margin-top: var(--space-xs);
+  font-size: var(--font-size-md);
+}
+
 .title {
   margin-top: var(--space-lg);
   font-size: var(--font-size-xl);

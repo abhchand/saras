@@ -16,9 +16,9 @@ function findByCapital(capital: string) {
 }
 
 describe.each(targets)('guessing the %s', (target) => {
-  test.each(usStates)('$name has enough hints, and none say it', (state) => {
+  test.each(usStates)('$name has hints, and none say the answer', (state) => {
     const hints = getHints(state, target);
-    expect(hints.length).toBeGreaterThanOrEqual(target === 'capital' ? 4 : 3);
+    expect(hints.length).toBeGreaterThanOrEqual(target === 'capital' ? 1 : 4);
     expect(new Set(hints).size).toBe(hints.length);
     for (const hint of hints) {
       expect(normalizeName(hint)).not.toContain(
@@ -44,18 +44,21 @@ describe.each(targets)('guessing the %s', (target) => {
 });
 
 describe('getHints', () => {
-  it('gives the first letter of the capital only when guessing it', () => {
-    const ohio = findByCapital('Columbus');
-    const hint = 'The capital starts with C.';
-    expect(getHints(ohio, 'capital')).toContain(hint);
-    expect(getHints(ohio, 'state')).not.toContain(hint);
+  it('gives only the first letter when guessing the capital', () => {
+    const missouri = findByCapital('Jefferson City');
+    expect(getHints(missouri, 'capital')).toEqual([
+      'The capital starts with J.',
+    ]);
   });
 
-  it('names the largest cities other than the capital', () => {
-    const cities = getHints(findByCapital('Phoenix'), 'capital').filter(
-      (hint) => hint.includes('largest cities'),
-    );
-    expect(cities).toEqual(['One of its largest cities is Tucson.']);
+  it('gives the first letter and state hints when guessing the state', () => {
+    const arizona = findByCapital('Phoenix');
+    const hints = getHints(arizona, 'state');
+    expect(hints).toContain('The state starts with A.');
+    expect(hints).toContain(arizona.funFacts[0]);
+    expect(hints.filter((hint) => hint.includes('largest cities'))).toEqual([
+      'One of its largest cities is Tucson.',
+    ]);
   });
 });
 

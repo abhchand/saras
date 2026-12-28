@@ -28,12 +28,10 @@ function getAllAnswers(target: Target): string[] {
 }
 
 export function getHints(state: UsState, target: Target): string[] {
-  const hints = getUsStateHints(state);
-  if (target === 'capital') {
-    // The others are about the state, which this player can already see.
-    hints.push(`The capital starts with ${state.capital[0]}.`);
-  }
-  return withoutAnswer(hints, getAnswer(state, target));
+  const firstLetter = `The ${target} starts with ${getAnswer(state, target)[0]}.`;
+  // The other hints describe the state, so they only help to guess the state.
+  if (target === 'capital') return [firstLetter];
+  return withoutAnswer([firstLetter, ...getUsStateHints(state)], state.name);
 }
 
 /** One question for each state, in random order. */

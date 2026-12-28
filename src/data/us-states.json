@@ -2,10 +2,11 @@
   {
     "name": "Alabama",
     "abbreviation": "AL",
+    "nickname": "The Yellowhammer State",
     "capital": "Montgomery",
     "largestCities": [
-      "Huntsville",
-      "Mobile"
+      "Birmingham",
+      "Huntsville"
     ],
     "funFacts": [
       "The giant rocket that carried astronauts to the Moon was designed here.",
@@ -16,6 +17,7 @@
   {
     "name": "Alaska",
     "abbreviation": "AK",
+    "nickname": "The Last Frontier",
     "capital": "Juneau",
     "largestCities": [
       "Anchorage"
@@ -30,6 +32,7 @@
   {
     "name": "Arizona",
     "abbreviation": "AZ",
+    "nickname": "The Grand Canyon State",
     "capital": "Phoenix",
     "largestCities": [
       "Phoenix",
@@ -44,6 +47,7 @@
   {
     "name": "Arkansas",
     "abbreviation": "AR",
+    "nickname": "The Natural State",
     "capital": "Little Rock",
     "largestCities": [
       "Little Rock"
@@ -57,11 +61,12 @@
   {
     "name": "California",
     "abbreviation": "CA",
+    "nickname": "The Golden State",
     "capital": "Sacramento",
     "largestCities": [
       "Los Angeles",
-      "San Diego",
-      "San Jose"
+      "San Francisco",
+      "San Diego"
     ],
     "funFacts": [
       "More people live here than in any other state.",
@@ -73,6 +78,7 @@
   {
     "name": "Colorado",
     "abbreviation": "CO",
+    "nickname": "The Centennial State",
     "capital": "Denver",
     "largestCities": [
       "Denver",
@@ -86,9 +92,10 @@
   {
     "name": "Connecticut",
     "abbreviation": "CT",
+    "nickname": "The Constitution State",
     "capital": "Hartford",
     "largestCities": [
-      "Bridgeport"
+      "Hartford"
     ],
     "funFacts": [
       "The Frisbee got its name from a pie company here.",
@@ -98,6 +105,7 @@
   {
     "name": "Delaware",
     "abbreviation": "DE",
+    "nickname": "The First State",
     "capital": "Dover",
     "largestCities": [
       "Wilmington"
@@ -112,11 +120,12 @@
   {
     "name": "Florida",
     "abbreviation": "FL",
+    "nickname": "The Sunshine State",
     "capital": "Tallahassee",
     "largestCities": [
-      "Jacksonville",
       "Miami",
-      "Tampa"
+      "Tampa",
+      "Orlando"
     ],
     "funFacts": [
       "Rockets blast off to space from here.",
@@ -127,11 +136,12 @@
   {
     "name": "Georgia",
     "abbreviation": "GA",
+    "nickname": "The Peach State",
     "capital": "Atlanta",
     "largestCities": [
       "Atlanta",
-      "Columbus",
-      "Augusta"
+      "Augusta",
+      "Savannah"
     ],
     "funFacts": [
       "This state is famous for peaches.",
@@ -143,6 +153,7 @@
   {
     "name": "Hawaii",
     "abbreviation": "HI",
+    "nickname": "The Aloha State",
     "capital": "Honolulu",
     "largestCities": [
       "Honolulu"
@@ -157,6 +168,7 @@
   {
     "name": "Idaho",
     "abbreviation": "ID",
+    "nickname": "The Gem State",
     "capital": "Boise",
     "largestCities": [
       "Boise"
@@ -170,11 +182,12 @@
   {
     "name": "Illinois",
     "abbreviation": "IL",
+    "nickname": "The Prairie State",
     "capital": "Springfield",
     "largestCities": [
       "Chicago",
-      "Aurora",
-      "Naperville"
+      "Peoria",
+      "Rockford"
     ],
     "funFacts": [
       "Abraham Lincoln lived here before he became president.",
@@ -185,6 +198,7 @@
   {
     "name": "Indiana",
     "abbreviation": "IN",
+    "nickname": "The Hoosier State",
     "capital": "Indianapolis",
     "largestCities": [
       "Indianapolis",
@@ -198,6 +212,7 @@
   {
     "name": "Iowa",
     "abbreviation": "IA",
+    "nickname": "The Hawkeye State",
     "capital": "Des Moines",
     "largestCities": [
       "Des Moines"
@@ -210,6 +225,7 @@
   {
     "name": "Kansas",
     "abbreviation": "KS",
+    "nickname": "The Sunflower State",
     "capital": "Topeka",
     "largestCities": [
       "Wichita"
@@ -222,6 +238,7 @@
   {
     "name": "Kentucky",
     "abbreviation": "KY",
+    "nickname": "The Bluegrass State",
     "capital": "Frankfort",
     "largestCities": [
       "Louisville"
@@ -234,6 +251,7 @@
   {
     "name": "Louisiana",
     "abbreviation": "LA",
+    "nickname": "The Pelican State",
     "capital": "Baton Rouge",
     "largestCities": [
       "New Orleans"
@@ -247,6 +265,7 @@
   {
     "name": "Maine",
     "abbreviation": "ME",
+    "nickname": "The Pine Tree State",
     "capital": "Augusta",
     "largestCities": [
       "Portland"
@@ -260,10 +279,11 @@
   {
     "name": "Maryland",
     "abbreviation": "MD",
+    "nickname": "The Old Line State",
     "capital": "Annapolis",
     "largestCities": [
       "Baltimore",
-      "Frederick"
+      "Hagerstown"
     ],
     "funFacts": [
       "This state is famous for blue crabs.",
@@ -274,6 +294,7 @@
   {
     "name": "Massachusetts",
     "abbreviation": "MA",
+    "nickname": "The Bay State",
     "capital": "Boston",
     "largestCities": [
       "Boston",
@@ -288,11 +309,12 @@
   {
     "name": "Michigan",
     "abbreviation": "MI",
+    "nickname": "The Great Lakes State",
     "capital": "Lansing",
     "largestCities": [
       "Detroit",
       "Grand Rapids",
-      "Warren"
+      "Lansing"
     ],
     "funFacts": [
       "Part of this state is shaped like a mitten.",
@@ -303,10 +325,11 @@
   {
     "name": "Minnesota",
     "abbreviation": "MN",
+    "nickname": "The North Star State",
     "capital": "St. Paul",
     "largestCities": [
       "Minneapolis",
-      "St. Paul"
+      "Duluth"
     ],
     "funFacts": [
       "It is nicknamed the Land of 10,000 Lakes, but it has even more than that!",
@@ -316,6 +339,7 @@
   {
     "name": "Mississippi",
     "abbreviation": "MS",
+    "nickname": "The Magnolia State",
     "capital": "Jackson",
     "largestCities": [
       "Jackson"
@@ -328,10 +352,11 @@
   {
     "name": "Missouri",
     "abbreviation": "MO",
+    "nickname": "The Show-Me State",
     "capital": "Jefferson City",
     "largestCities": [
-      "Kansas City",
-      "St. Louis"
+      "St. Louis",
+      "Kansas City"
     ],
     "funFacts": [
       "The tallest arch in the world is here. You can ride to the top!",
@@ -342,6 +367,7 @@
   {
     "name": "Montana",
     "abbreviation": "MT",
+    "nickname": "The Treasure State",
     "capital": "Helena",
     "largestCities": [
       "Billings"
@@ -354,6 +380,7 @@
   {
     "name": "Nebraska",
     "abbreviation": "NE",
+    "nickname": "The Cornhusker State",
     "capital": "Lincoln",
     "largestCities": [
       "Omaha"
@@ -366,6 +393,7 @@
   {
     "name": "Nevada",
     "abbreviation": "NV",
+    "nickname": "The Silver State",
     "capital": "Carson City",
     "largestCities": [
       "Las Vegas"
@@ -379,6 +407,7 @@
   {
     "name": "New Hampshire",
     "abbreviation": "NH",
+    "nickname": "The Granite State",
     "capital": "Concord",
     "largestCities": [
       "Manchester"
@@ -391,10 +420,11 @@
   {
     "name": "New Jersey",
     "abbreviation": "NJ",
+    "nickname": "The Garden State",
     "capital": "Trenton",
     "largestCities": [
       "Newark",
-      "Jersey City"
+      "Trenton"
     ],
     "funFacts": [
       "The streets in the board game Monopoly are named after streets here.",
@@ -405,6 +435,7 @@
   {
     "name": "New Mexico",
     "abbreviation": "NM",
+    "nickname": "The Land of Enchantment",
     "capital": "Santa Fe",
     "largestCities": [
       "Albuquerque"
@@ -417,11 +448,12 @@
   {
     "name": "New York",
     "abbreviation": "NY",
+    "nickname": "The Empire State",
     "capital": "Albany",
     "largestCities": [
       "New York City",
       "Buffalo",
-      "Yonkers"
+      "Rochester"
     ],
     "funFacts": [
       "This state is famous for the Statue of Liberty.",
@@ -432,6 +464,7 @@
   {
     "name": "North Carolina",
     "abbreviation": "NC",
+    "nickname": "The Tar Heel State",
     "capital": "Raleigh",
     "largestCities": [
       "Charlotte",
@@ -446,6 +479,7 @@
   {
     "name": "North Dakota",
     "abbreviation": "ND",
+    "nickname": "The Peace Garden State",
     "capital": "Bismarck",
     "largestCities": [
       "Fargo"
@@ -459,11 +493,12 @@
   {
     "name": "Ohio",
     "abbreviation": "OH",
+    "nickname": "The Buckeye State",
     "capital": "Columbus",
     "largestCities": [
+      "Cincinnati",
       "Columbus",
-      "Cleveland",
-      "Cincinnati"
+      "Cleveland"
     ],
     "funFacts": [
       "The Wright brothers built their airplanes in a bike shop here.",
@@ -473,6 +508,7 @@
   {
     "name": "Oklahoma",
     "abbreviation": "OK",
+    "nickname": "The Sooner State",
     "capital": "Oklahoma City",
     "largestCities": [
       "Oklahoma City"
@@ -486,6 +522,7 @@
   {
     "name": "Oregon",
     "abbreviation": "OR",
+    "nickname": "The Beaver State",
     "capital": "Salem",
     "largestCities": [
       "Portland"
@@ -499,6 +536,7 @@
   {
     "name": "Pennsylvania",
     "abbreviation": "PA",
+    "nickname": "The Keystone State",
     "capital": "Harrisburg",
     "largestCities": [
       "Philadelphia",
@@ -514,6 +552,7 @@
   {
     "name": "Rhode Island",
     "abbreviation": "RI",
+    "nickname": "The Ocean State",
     "capital": "Providence",
     "largestCities": [
       "Providence"
@@ -526,10 +565,11 @@
   {
     "name": "South Carolina",
     "abbreviation": "SC",
+    "nickname": "The Palmetto State",
     "capital": "Columbia",
     "largestCities": [
-      "Charleston",
-      "Columbia"
+      "Greenville",
+      "Charleston"
     ],
     "funFacts": [
       "Its flag has a palmetto tree and a crescent shape on it.",
@@ -539,6 +579,7 @@
   {
     "name": "South Dakota",
     "abbreviation": "SD",
+    "nickname": "The Mount Rushmore State",
     "capital": "Pierre",
     "largestCities": [
       "Sioux Falls"
@@ -551,6 +592,7 @@
   {
     "name": "Tennessee",
     "abbreviation": "TN",
+    "nickname": "The Volunteer State",
     "capital": "Nashville",
     "largestCities": [
       "Nashville",
@@ -565,11 +607,12 @@
   {
     "name": "Texas",
     "abbreviation": "TX",
+    "nickname": "The Lone Star State",
     "capital": "Austin",
     "largestCities": [
+      "Dallas",
       "Houston",
-      "San Antonio",
-      "Dallas"
+      "San Antonio"
     ],
     "funFacts": [
       "This is the second largest state.",
@@ -581,6 +624,7 @@
   {
     "name": "Utah",
     "abbreviation": "UT",
+    "nickname": "The Beehive State",
     "capital": "Salt Lake City",
     "largestCities": [
       "Salt Lake City"
@@ -594,6 +638,7 @@
   {
     "name": "Vermont",
     "abbreviation": "VT",
+    "nickname": "The Green Mountain State",
     "capital": "Montpelier",
     "largestCities": [
       "Burlington"
@@ -606,10 +651,11 @@
   {
     "name": "Virginia",
     "abbreviation": "VA",
+    "nickname": "The Old Dominion",
     "capital": "Richmond",
     "largestCities": [
       "Virginia Beach",
-      "Chesapeake"
+      "Richmond"
     ],
     "funFacts": [
       "Eight presidents were born here, more than in any other state.",
@@ -619,6 +665,7 @@
   {
     "name": "Washington",
     "abbreviation": "WA",
+    "nickname": "The Evergreen State",
     "capital": "Olympia",
     "largestCities": [
       "Seattle",
@@ -633,9 +680,10 @@
   {
     "name": "West Virginia",
     "abbreviation": "WV",
+    "nickname": "The Mountain State",
     "capital": "Charleston",
     "largestCities": [
-      "Charleston"
+      "Huntington"
     ],
     "funFacts": [
       "It is nicknamed the Mountain State because it is so hilly.",
@@ -645,6 +693,7 @@
   {
     "name": "Wisconsin",
     "abbreviation": "WI",
+    "nickname": "The Badger State",
     "capital": "Madison",
     "largestCities": [
       "Milwaukee",
@@ -658,6 +707,7 @@
   {
     "name": "Wyoming",
     "abbreviation": "WY",
+    "nickname": "The Equality State",
     "capital": "Cheyenne",
     "largestCities": [
       "Cheyenne"

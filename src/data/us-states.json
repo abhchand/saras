@@ -1,0 +1,670 @@
+[
+  {
+    "name": "Alabama",
+    "abbreviation": "AL",
+    "capital": "Montgomery",
+    "largestCities": [
+      "Huntsville",
+      "Mobile"
+    ],
+    "funFacts": [
+      "The giant rocket that carried astronauts to the Moon was designed here.",
+      "Helen Keller, a famous writer who could not see or hear, was born here.",
+      "Rosa Parks stood up for fairness here by refusing to give up her bus seat."
+    ]
+  },
+  {
+    "name": "Alaska",
+    "abbreviation": "AK",
+    "capital": "Juneau",
+    "largestCities": [
+      "Anchorage"
+    ],
+    "funFacts": [
+      "This is the largest state. It is more than twice as big as Texas!",
+      "It has the tallest mountain in North America, called Denali.",
+      "In the far north, the summer sun does not set for weeks.",
+      "Teams of sled dogs race across the snow here for about 1,000 miles."
+    ]
+  },
+  {
+    "name": "Arizona",
+    "abbreviation": "AZ",
+    "capital": "Phoenix",
+    "largestCities": [
+      "Phoenix",
+      "Tucson"
+    ],
+    "funFacts": [
+      "This state is famous for the Grand Canyon, which is about a mile deep.",
+      "Giant saguaro cactuses grow here. Some are taller than a house!",
+      "A space rock crashed here about 50,000 years ago and left a huge crater."
+    ]
+  },
+  {
+    "name": "Arkansas",
+    "abbreviation": "AR",
+    "capital": "Little Rock",
+    "largestCities": [
+      "Little Rock"
+    ],
+    "funFacts": [
+      "You can dig for real diamonds in a park here and keep what you find.",
+      "Farmers here grow more rice than any other state.",
+      "Hot water bubbles up from the ground in one of its national parks."
+    ]
+  },
+  {
+    "name": "California",
+    "abbreviation": "CA",
+    "capital": "Sacramento",
+    "largestCities": [
+      "Los Angeles",
+      "San Diego",
+      "San Jose"
+    ],
+    "funFacts": [
+      "More people live here than in any other state.",
+      "The tallest trees in the world, coast redwoods, grow here.",
+      "This state is famous for making movies in Hollywood.",
+      "Death Valley, one of the hottest places on Earth, is here."
+    ]
+  },
+  {
+    "name": "Colorado",
+    "abbreviation": "CO",
+    "capital": "Denver",
+    "largestCities": [
+      "Denver",
+      "Colorado Springs"
+    ],
+    "funFacts": [
+      "More than 50 mountains here are over 14,000 feet tall.",
+      "You can sled down the tallest sand dunes in North America here."
+    ]
+  },
+  {
+    "name": "Connecticut",
+    "abbreviation": "CT",
+    "capital": "Hartford",
+    "largestCities": [
+      "Bridgeport"
+    ],
+    "funFacts": [
+      "The Frisbee got its name from a pie company here.",
+      "The world's first nuclear-powered submarine was built here."
+    ]
+  },
+  {
+    "name": "Delaware",
+    "abbreviation": "DE",
+    "capital": "Dover",
+    "largestCities": [
+      "Wilmington"
+    ],
+    "funFacts": [
+      "This was the first state to approve the U.S. Constitution.",
+      "It is the second smallest state.",
+      "It has only three counties, fewer than any other state.",
+      "Lots and lots of horseshoe crabs crawl onto its beaches each spring."
+    ]
+  },
+  {
+    "name": "Florida",
+    "abbreviation": "FL",
+    "capital": "Tallahassee",
+    "largestCities": [
+      "Jacksonville",
+      "Miami",
+      "Tampa"
+    ],
+    "funFacts": [
+      "Rockets blast off to space from here.",
+      "Alligators and crocodiles both live in the wild here.",
+      "This state is famous for sunny beaches and oranges."
+    ]
+  },
+  {
+    "name": "Georgia",
+    "abbreviation": "GA",
+    "capital": "Atlanta",
+    "largestCities": [
+      "Atlanta",
+      "Columbus",
+      "Augusta"
+    ],
+    "funFacts": [
+      "This state is famous for peaches.",
+      "Farmers here grow more peanuts than any other state.",
+      "Dr. Martin Luther King Jr. was born here.",
+      "A 2,200-mile trail called the Appalachian Trail starts in this state."
+    ]
+  },
+  {
+    "name": "Hawaii",
+    "abbreviation": "HI",
+    "capital": "Honolulu",
+    "largestCities": [
+      "Honolulu"
+    ],
+    "funFacts": [
+      "This is the only state made up entirely of islands.",
+      "Volcanoes here pour out hot lava that cools into new land.",
+      "Surfing became popular here long before it spread to the rest of the country.",
+      "Its Native language uses only 13 letters."
+    ]
+  },
+  {
+    "name": "Idaho",
+    "abbreviation": "ID",
+    "capital": "Boise",
+    "largestCities": [
+      "Boise"
+    ],
+    "funFacts": [
+      "This state is famous for potatoes. It grows more than any other state!",
+      "Astronauts practiced for their Moon trips on its old lava fields.",
+      "It is nicknamed the Gem State because so many kinds of gems are found here."
+    ]
+  },
+  {
+    "name": "Illinois",
+    "abbreviation": "IL",
+    "capital": "Springfield",
+    "largestCities": [
+      "Chicago",
+      "Aurora",
+      "Naperville"
+    ],
+    "funFacts": [
+      "Abraham Lincoln lived here before he became president.",
+      "The world's first skyscraper was built here. It was 10 stories tall.",
+      "Farmers here grow more pumpkins than any other state."
+    ]
+  },
+  {
+    "name": "Indiana",
+    "abbreviation": "IN",
+    "capital": "Indianapolis",
+    "largestCities": [
+      "Indianapolis",
+      "Fort Wayne"
+    ],
+    "funFacts": [
+      "A famous 500-mile car race is held here every year.",
+      "Stone from here was used to build the Empire State Building."
+    ]
+  },
+  {
+    "name": "Iowa",
+    "abbreviation": "IA",
+    "capital": "Des Moines",
+    "largestCities": [
+      "Des Moines"
+    ],
+    "funFacts": [
+      "Farmers here grow more corn than any other state.",
+      "Its state fair shows off a life-size cow made of butter."
+    ]
+  },
+  {
+    "name": "Kansas",
+    "abbreviation": "KS",
+    "capital": "Topeka",
+    "largestCities": [
+      "Wichita"
+    ],
+    "funFacts": [
+      "In \"The Wizard of Oz,\" Dorothy and her dog Toto live here.",
+      "This state is nicknamed the Sunflower State."
+    ]
+  },
+  {
+    "name": "Kentucky",
+    "abbreviation": "KY",
+    "capital": "Frankfort",
+    "largestCities": [
+      "Louisville"
+    ],
+    "funFacts": [
+      "The longest known cave in the world is here.",
+      "A famous horse race is held here every May."
+    ]
+  },
+  {
+    "name": "Louisiana",
+    "abbreviation": "LA",
+    "capital": "Baton Rouge",
+    "largestCities": [
+      "New Orleans"
+    ],
+    "funFacts": [
+      "This state is famous for its colorful Mardi Gras parades.",
+      "Alligators live in its swamps and slow-moving streams called bayous.",
+      "It has parishes instead of counties."
+    ]
+  },
+  {
+    "name": "Maine",
+    "abbreviation": "ME",
+    "capital": "Augusta",
+    "largestCities": [
+      "Portland"
+    ],
+    "funFacts": [
+      "This state is famous for lobsters.",
+      "It is the only state that touches just one other state.",
+      "Tiny wild blueberries grow all over its fields."
+    ]
+  },
+  {
+    "name": "Maryland",
+    "abbreviation": "MD",
+    "capital": "Annapolis",
+    "largestCities": [
+      "Baltimore",
+      "Frederick"
+    ],
+    "funFacts": [
+      "This state is famous for blue crabs.",
+      "\"The Star-Spangled Banner\" was written here.",
+      "One part of it is so skinny that it is less than two miles wide."
+    ]
+  },
+  {
+    "name": "Massachusetts",
+    "abbreviation": "MA",
+    "capital": "Boston",
+    "largestCities": [
+      "Boston",
+      "Worcester"
+    ],
+    "funFacts": [
+      "The Pilgrims and the Wampanoag people shared a harvest feast here in 1621.",
+      "Basketball was invented here. The first hoops were peach baskets!",
+      "Angry colonists dumped tea into the harbor here in 1773."
+    ]
+  },
+  {
+    "name": "Michigan",
+    "abbreviation": "MI",
+    "capital": "Lansing",
+    "largestCities": [
+      "Detroit",
+      "Grand Rapids",
+      "Warren"
+    ],
+    "funFacts": [
+      "Part of this state is shaped like a mitten.",
+      "It touches four of the five Great Lakes.",
+      "This state is famous for growing apples and making cars."
+    ]
+  },
+  {
+    "name": "Minnesota",
+    "abbreviation": "MN",
+    "capital": "St. Paul",
+    "largestCities": [
+      "Minneapolis",
+      "St. Paul"
+    ],
+    "funFacts": [
+      "It is nicknamed the Land of 10,000 Lakes, but it has even more than that!",
+      "One of the biggest malls in the country is here, with a theme park inside."
+    ]
+  },
+  {
+    "name": "Mississippi",
+    "abbreviation": "MS",
+    "capital": "Jackson",
+    "largestCities": [
+      "Jackson"
+    ],
+    "funFacts": [
+      "Farms here raise more catfish than any other state.",
+      "This state is named after one of the longest rivers in the country."
+    ]
+  },
+  {
+    "name": "Missouri",
+    "abbreviation": "MO",
+    "capital": "Jefferson City",
+    "largestCities": [
+      "Kansas City",
+      "St. Louis"
+    ],
+    "funFacts": [
+      "The tallest arch in the world is here. You can ride to the top!",
+      "Pony Express riders set off from here to carry mail out west.",
+      "It is nicknamed the Cave State because it has thousands of caves."
+    ]
+  },
+  {
+    "name": "Montana",
+    "abbreviation": "MT",
+    "capital": "Helena",
+    "largestCities": [
+      "Billings"
+    ],
+    "funFacts": [
+      "Grizzly bears live in its mountains.",
+      "It has a national park named after its glaciers, which are rivers of ice."
+    ]
+  },
+  {
+    "name": "Nebraska",
+    "abbreviation": "NE",
+    "capital": "Lincoln",
+    "largestCities": [
+      "Omaha"
+    ],
+    "funFacts": [
+      "Hundreds of thousands of cranes stop here to rest every spring.",
+      "Pioneers in covered wagons looked for a tall rock here called Chimney Rock."
+    ]
+  },
+  {
+    "name": "Nevada",
+    "abbreviation": "NV",
+    "capital": "Carson City",
+    "largestCities": [
+      "Las Vegas"
+    ],
+    "funFacts": [
+      "This is the driest state. It gets very little rain.",
+      "More wild horses live here than in any other state.",
+      "One of its cities is famous for bright, flashing lights and entertainment."
+    ]
+  },
+  {
+    "name": "New Hampshire",
+    "abbreviation": "NH",
+    "capital": "Concord",
+    "largestCities": [
+      "Manchester"
+    ],
+    "funFacts": [
+      "It has the shortest ocean coastline of any state that touches the sea.",
+      "One of its towns opened the first free public library paid for by taxes."
+    ]
+  },
+  {
+    "name": "New Jersey",
+    "abbreviation": "NJ",
+    "capital": "Trenton",
+    "largestCities": [
+      "Newark",
+      "Jersey City"
+    ],
+    "funFacts": [
+      "The streets in the board game Monopoly are named after streets here.",
+      "Thomas Edison worked on his light bulb here.",
+      "People live closer together here than in any other state."
+    ]
+  },
+  {
+    "name": "New Mexico",
+    "abbreviation": "NM",
+    "capital": "Santa Fe",
+    "largestCities": [
+      "Albuquerque"
+    ],
+    "funFacts": [
+      "Hundreds of hot air balloons float into the sky here every fall.",
+      "You can sled on sparkling white sand dunes here."
+    ]
+  },
+  {
+    "name": "New York",
+    "abbreviation": "NY",
+    "capital": "Albany",
+    "largestCities": [
+      "New York City",
+      "Buffalo",
+      "Yonkers"
+    ],
+    "funFacts": [
+      "This state is famous for the Statue of Liberty.",
+      "You can take a boat ride near the giant waterfalls at Niagara Falls.",
+      "The city with the most people in the whole country is here."
+    ]
+  },
+  {
+    "name": "North Carolina",
+    "abbreviation": "NC",
+    "capital": "Raleigh",
+    "largestCities": [
+      "Charlotte",
+      "Raleigh",
+      "Greensboro"
+    ],
+    "funFacts": [
+      "The Wright brothers flew the first airplane here in 1903.",
+      "Farmers here grow more sweet potatoes than any other state."
+    ]
+  },
+  {
+    "name": "North Dakota",
+    "abbreviation": "ND",
+    "capital": "Bismarck",
+    "largestCities": [
+      "Fargo"
+    ],
+    "funFacts": [
+      "The world's largest buffalo statue is here. It is as tall as a two-story house!",
+      "In summer, whole fields here turn yellow with sunflowers.",
+      "Teddy Roosevelt was a rancher here before he became president."
+    ]
+  },
+  {
+    "name": "Ohio",
+    "abbreviation": "OH",
+    "capital": "Columbus",
+    "largestCities": [
+      "Columbus",
+      "Cleveland",
+      "Cincinnati"
+    ],
+    "funFacts": [
+      "The Wright brothers built their airplanes in a bike shop here.",
+      "It is the only state with a flag that is not a rectangle."
+    ]
+  },
+  {
+    "name": "Oklahoma",
+    "abbreviation": "OK",
+    "capital": "Oklahoma City",
+    "largestCities": [
+      "Oklahoma City"
+    ],
+    "funFacts": [
+      "This state is shaped like a pan with a long handle.",
+      "More than 35 Native American nations have their home here.",
+      "Its state vegetable is the watermelon!"
+    ]
+  },
+  {
+    "name": "Oregon",
+    "abbreviation": "OR",
+    "capital": "Salem",
+    "largestCities": [
+      "Portland"
+    ],
+    "funFacts": [
+      "The deepest lake in the country is here, inside an old volcano.",
+      "Its flag is the only state flag with a different picture on each side.",
+      "One of the largest living things on Earth is here. It is a giant fungus!"
+    ]
+  },
+  {
+    "name": "Pennsylvania",
+    "abbreviation": "PA",
+    "capital": "Harrisburg",
+    "largestCities": [
+      "Philadelphia",
+      "Pittsburgh",
+      "Allentown"
+    ],
+    "funFacts": [
+      "A town here is famous for Hershey's chocolate.",
+      "The Declaration of Independence was signed here.",
+      "A groundhog named Phil \"predicts\" the weather here every February."
+    ]
+  },
+  {
+    "name": "Rhode Island",
+    "abbreviation": "RI",
+    "capital": "Providence",
+    "largestCities": [
+      "Providence"
+    ],
+    "funFacts": [
+      "This is the smallest state.",
+      "It is nicknamed the Ocean State. You are never far from the sea here!"
+    ]
+  },
+  {
+    "name": "South Carolina",
+    "abbreviation": "SC",
+    "capital": "Columbia",
+    "largestCities": [
+      "Charleston",
+      "Columbia"
+    ],
+    "funFacts": [
+      "Its flag has a palmetto tree and a crescent shape on it.",
+      "Baby sea turtles hatch on its beaches every summer."
+    ]
+  },
+  {
+    "name": "South Dakota",
+    "abbreviation": "SD",
+    "capital": "Pierre",
+    "largestCities": [
+      "Sioux Falls"
+    ],
+    "funFacts": [
+      "The faces of four presidents are carved into a mountain here.",
+      "Its Badlands are full of striped, pointy rocks."
+    ]
+  },
+  {
+    "name": "Tennessee",
+    "abbreviation": "TN",
+    "capital": "Nashville",
+    "largestCities": [
+      "Nashville",
+      "Memphis"
+    ],
+    "funFacts": [
+      "This state is famous for country music.",
+      "Part of the most visited national park, the Great Smoky Mountains, is here.",
+      "You can visit Dollywood, a theme park named after the country singer Dolly Parton!"
+    ]
+  },
+  {
+    "name": "Texas",
+    "abbreviation": "TX",
+    "capital": "Austin",
+    "largestCities": [
+      "Houston",
+      "San Antonio",
+      "Dallas"
+    ],
+    "funFacts": [
+      "This is the second largest state.",
+      "It was once its own country.",
+      "This state is famous for cowboys and cattle.",
+      "Astronauts in space talk to Mission Control here."
+    ]
+  },
+  {
+    "name": "Utah",
+    "abbreviation": "UT",
+    "capital": "Salt Lake City",
+    "largestCities": [
+      "Salt Lake City"
+    ],
+    "funFacts": [
+      "It has a lake so salty that people float easily in it.",
+      "More than 2,000 natural stone arches stand in one park here.",
+      "This state is famous for skiing as an outdoor activity."
+    ]
+  },
+  {
+    "name": "Vermont",
+    "abbreviation": "VT",
+    "capital": "Montpelier",
+    "largestCities": [
+      "Burlington"
+    ],
+    "funFacts": [
+      "This state is famous for maple syrup. It makes more than any other state!",
+      "This state is famous for having beautiful fall colors that people travel to visit."
+    ]
+  },
+  {
+    "name": "Virginia",
+    "abbreviation": "VA",
+    "capital": "Richmond",
+    "largestCities": [
+      "Virginia Beach",
+      "Chesapeake"
+    ],
+    "funFacts": [
+      "Eight presidents were born here, more than in any other state.",
+      "The first English town in America that lasted was built here in 1607."
+    ]
+  },
+  {
+    "name": "Washington",
+    "abbreviation": "WA",
+    "capital": "Olympia",
+    "largestCities": [
+      "Seattle",
+      "Spokane"
+    ],
+    "funFacts": [
+      "This is the only state named after a president.",
+      "A volcano here called Mount St. Helens erupted in 1980.",
+      "You can ride to the top of a tower here called the Space Needle."
+    ]
+  },
+  {
+    "name": "West Virginia",
+    "abbreviation": "WV",
+    "capital": "Charleston",
+    "largestCities": [
+      "Charleston"
+    ],
+    "funFacts": [
+      "It is nicknamed the Mountain State because it is so hilly.",
+      "One of the oldest rivers in the world is here. It is called the New River!"
+    ]
+  },
+  {
+    "name": "Wisconsin",
+    "abbreviation": "WI",
+    "capital": "Madison",
+    "largestCities": [
+      "Milwaukee",
+      "Madison"
+    ],
+    "funFacts": [
+      "This state is famous for cheese. It makes more than any other state!",
+      "Football fans here wear hats shaped like cheese."
+    ]
+  },
+  {
+    "name": "Wyoming",
+    "abbreviation": "WY",
+    "capital": "Cheyenne",
+    "largestCities": [
+      "Cheyenne"
+    ],
+    "funFacts": [
+      "Fewer people live here than in any other state.",
+      "Most of Yellowstone, the world's first national park, is here."
+    ]
+  }
+]

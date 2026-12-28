@@ -1,0 +1,48 @@
+.toggle {
+  display: inline-flex;
+  justify-self: center;
+  max-width: 100%;
+  border: var(--size-border) solid var(--color-purple);
+  border-radius: var(--radius-pill);
+}
+
+.option {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--size-touch-target);
+  padding: 0 var(--space-md);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-heading);
+  white-space: nowrap;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--color-lavender);
+}
+
+.option:has(:checked) {
+  background: var(--color-yellow);
+}
+
+/* The real radio button covers its option, unseen, so the keyboard works. */
+.input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  appearance: none;
+}
+
+@media (width <= 600px) {
+  .option {
+    padding: 0 var(--space-xs);
+    font-size: var(--font-size-sm);
+  }
+}

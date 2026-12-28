@@ -43,6 +43,13 @@ test('reports when speech starts and ends', () => {
   expect(onEnd).toHaveBeenCalledOnce();
 });
 
+test.each([
+  ['Pierre', 'Peer'],
+  ['St. Paul', 'Saint Paul'],
+])('says %s as %s', (name, spoken) => {
+  expect(start(name).utterance.text).toBe(spoken);
+});
+
 test('ends when the browser reports an error', () => {
   const { utterance, onEnd } = start('Arkansas');
   utterance.onerror();

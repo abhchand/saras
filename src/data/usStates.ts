@@ -12,3 +12,5 @@ export interface UsState {
 export const usStates: UsState[] = data;
 
 export const usStateNames = usStates.map((state) => state.name);
+
+export const usStateCapitals = usStates.map((state) => state.capital);

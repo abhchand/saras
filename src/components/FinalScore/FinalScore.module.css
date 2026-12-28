@@ -1,0 +1,28 @@
+.final {
+  display: grid;
+  gap: var(--space-md);
+  justify-items: center;
+  padding: var(--space-lg) var(--space-md);
+  text-align: center;
+  border: var(--size-border) solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.final h2:focus {
+  outline: none;
+}
+
+.score {
+  color: var(--color-purple);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-xl);
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: center;
+}

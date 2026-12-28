@@ -1,6 +1,7 @@
-import { usStates, type UsState } from '../../data/usStates';
+import { getUsStateHints, withoutAnswer } from '../../data/usStateHints';
+import { usStateNames, usStates, type UsState } from '../../data/usStates';
+import { pickChoices } from '../../lib/pickChoices';
 import { shuffle } from '../../lib/shuffle';
-import { getHints } from './hints';
 
 export interface Question {
   state: UsState;
@@ -9,17 +10,18 @@ export interface Question {
   hints: string[];
 }
 
-const WRONG_CHOICES = 3;
+export function getHints(state: UsState): string[] {
+  return withoutAnswer(
+    [`The capital is ${state.capital}.`, ...getUsStateHints(state)],
+    state.name,
+  );
+}
 
 /** One question for each state, in random order. */
 export function createQuestions(): Question[] {
-  return shuffle(usStates).map((state) => {
-    const others = usStates.filter((other) => other !== state);
-    const wrong = shuffle(others).slice(0, WRONG_CHOICES);
-    return {
-      state,
-      choices: shuffle([state, ...wrong]).map(({ name }) => name),
-      hints: shuffle(getHints(state)),
-    };
-  });
+  return shuffle(usStates).map((state) => ({
+    state,
+    choices: pickChoices(state.name, usStateNames),
+    hints: shuffle(getHints(state)),
+  }));
 }

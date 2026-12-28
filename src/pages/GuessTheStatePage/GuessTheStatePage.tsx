@@ -1,9 +1,13 @@
 import { useState } from 'react';
-import { SiteHeader } from '../../components';
-import { FinalScore } from './FinalScore';
-import { Game, type Score } from './Game';
+import {
+  FinalScore,
+  ModePicker,
+  SiteHeader,
+  type Mode,
+  type Score,
+} from '../../components';
+import { Game } from './Game';
 import styles from './GuessTheStatePage.module.css';
-import { ModePicker, type Mode } from './ModePicker';
 
 type Screen =
   | { name: 'mode' }
@@ -20,7 +24,13 @@ export function GuessTheStatePage() {
       </SiteHeader>
       <main className={styles.main}>
         {screen.name === 'mode' && (
-          <ModePicker onPick={(mode) => setScreen({ name: 'game', mode })} />
+          <ModePicker
+            descriptions={{
+              easy: 'Pick the state from 4 choices.',
+              hard: 'Type the state’s name. Small spelling slips are OK!',
+            }}
+            onPick={(mode) => setScreen({ name: 'game', mode })}
+          />
         )}
         {screen.name === 'game' && (
           <Game
@@ -33,6 +43,7 @@ export function GuessTheStatePage() {
         {screen.name === 'score' && (
           <FinalScore
             score={screen.score}
+            noun="state"
             onPlayAgain={() => setScreen({ name: 'game', mode: screen.mode })}
             onChangeMode={() => setScreen({ name: 'mode' })}
           />

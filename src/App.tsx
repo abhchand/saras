@@ -10,6 +10,11 @@ const FillInTheMapPage = lazy(() =>
     default: module.FillInTheMapPage,
   })),
 );
+const GuessTheCapitalsPage = lazy(() =>
+  import('./pages/GuessTheCapitalsPage/GuessTheCapitalsPage').then(
+    (module) => ({ default: module.GuessTheCapitalsPage }),
+  ),
+);
 const GuessTheStatePage = lazy(() =>
   import('./pages/GuessTheStatePage/GuessTheStatePage').then((module) => ({
     default: module.GuessTheStatePage,
@@ -34,6 +39,10 @@ export function App() {
         <Route
           path="us-states/fill-in-the-map"
           element={<FillInTheMapPage />}
+        />
+        <Route
+          path="us-states/guess-the-capitals"
+          element={<GuessTheCapitalsPage />}
         />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

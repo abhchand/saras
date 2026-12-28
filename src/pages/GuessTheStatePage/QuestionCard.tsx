@@ -4,13 +4,14 @@ import {
   Button,
   ChoiceButtons,
   Dialog,
+  HintList,
   InlineSvg,
   UsMap,
+  type Mode,
 } from '../../components';
 import { getUsStateOutline } from '../../data/usStateOutlines';
 import type { UsState } from '../../data/usStates';
 import styles from './GuessTheStatePage.module.css';
-import type { Mode } from './ModePicker';
 
 const MAP_LABEL = 'Map of the US with the mystery state highlighted';
 
@@ -58,11 +59,7 @@ export function QuestionCard({
         </Button>
       </div>
       <div className={styles.answer}>
-        <ul className={styles.hints} aria-live="polite">
-          {hints.slice(0, hintCount).map((hint) => (
-            <li key={hint}>{hint}</li>
-          ))}
-        </ul>
+        <HintList hints={hints.slice(0, hintCount)} />
         <h2>Which state is this?</h2>
         {mode === 'easy' ? (
           <ChoiceButtons

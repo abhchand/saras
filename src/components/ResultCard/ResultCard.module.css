@@ -1,0 +1,29 @@
+.result {
+  display: grid;
+  gap: var(--space-md);
+  justify-items: center;
+  text-align: center;
+}
+
+.correct,
+.wrong {
+  width: 112px;
+  fill: var(--color-correct);
+  stroke: var(--color-off-white);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}
+
+.wrong {
+  fill: var(--color-wrong);
+}
+
+.correct circle,
+.wrong circle {
+  stroke: none;
+}
+
+.correct path {
+  fill: none;
+}

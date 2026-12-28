@@ -1,10 +1,14 @@
 import { levenshtein } from './levenshtein';
 
-/** Drops capitals, accents, spaces and punctuation, so "new york" is "newyork". */
+/**
+ * Drops capitals, accents, spaces and punctuation, so "New York" is "newyork".
+ * "Saint" is shortened, so "Saint Paul" is the same as "St. Paul".
+ */
 export function normalizeName(text: string): string {
   return text
     .normalize('NFD')
     .toLowerCase()
+    .replace(/\bsaint/g, 'st')
     .replace(/[^a-z]/g, '');
 }
 

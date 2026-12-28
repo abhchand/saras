@@ -3,7 +3,7 @@ import planets from '../../assets/collections/planets.svg?raw';
 import timesTables from '../../assets/collections/times-tables.svg?raw';
 import usStates from '../../assets/collections/us-states.svg?raw';
 import hero from '../../assets/home-hero.svg';
-import { CollectionCard, CurvedHeader, Logo } from '../../components';
+import { Badge, CollectionCard, CurvedHeader, Logo } from '../../components';
 import styles from './HomePage.module.css';
 
 export function HomePage() {
@@ -14,6 +14,9 @@ export function HomePage() {
           <div className={styles.titles}>
             <Logo />
             <h1 className={styles.title}>What do you want to learn today?</h1>
+            <p className={styles.ages}>
+              <Badge>Ages 5 and up</Badge>
+            </p>
           </div>
           <img className={styles.hero} src={hero} alt="" />
         </div>

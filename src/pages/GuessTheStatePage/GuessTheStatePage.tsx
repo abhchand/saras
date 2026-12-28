@@ -6,6 +6,7 @@ import {
   type Mode,
   type Score,
 } from '../../components';
+import { usePageTitle } from '../../lib/usePageTitle';
 import { Game } from './Game';
 import styles from './GuessTheStatePage.module.css';
 
@@ -15,6 +16,7 @@ type Screen =
   | { name: 'score'; mode: Mode; score: Score };
 
 export function GuessTheStatePage() {
+  usePageTitle('Guess the State');
   const [screen, setScreen] = useState<Screen>({ name: 'mode' });
 
   return (

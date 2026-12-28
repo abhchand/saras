@@ -4,9 +4,12 @@ import timesTables from '../../assets/collections/times-tables.svg?raw';
 import usStates from '../../assets/collections/us-states.svg?raw';
 import hero from '../../assets/home-hero.svg';
 import { Badge, CollectionCard, CurvedHeader, Logo } from '../../components';
+import { usePageTitle } from '../../lib/usePageTitle';
 import styles from './HomePage.module.css';
 
 export function HomePage() {
+  usePageTitle();
+
   return (
     <>
       <CurvedHeader color="purple">

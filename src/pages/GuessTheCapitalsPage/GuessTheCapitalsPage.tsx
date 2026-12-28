@@ -7,6 +7,7 @@ import {
   type Mode,
   type Score,
 } from '../../components';
+import { usePageTitle } from '../../lib/usePageTitle';
 import { Game } from './Game';
 import styles from './GuessTheCapitalsPage.module.css';
 import type { Target } from './questions';
@@ -33,6 +34,7 @@ const descriptions: Record<Target, Record<Mode, string>> = {
 };
 
 export function GuessTheCapitalsPage() {
+  usePageTitle('Guess the Capitals');
   const [target, setTarget] = useState<Target>('capital');
   const [screen, setScreen] = useState<Screen>({ name: 'mode' });
 

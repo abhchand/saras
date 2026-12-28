@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { SiteHeader, UsStateMap, type StateLook } from '../../components';
 import { usStates } from '../../data/usStates';
+import { usePageTitle } from '../../lib/usePageTitle';
 import styles from './LearningModePage.module.css';
 import { StateCard } from './StateCard';
 
@@ -12,6 +13,7 @@ const looks = Object.fromEntries(
 );
 
 export function LearningModePage() {
+  usePageTitle('Learning Mode');
   const [selected, setSelected] = useState<string | null>(null);
   const state = usStates.find(({ abbreviation }) => abbreviation === selected);
 

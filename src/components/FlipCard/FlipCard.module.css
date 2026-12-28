@@ -1,0 +1,36 @@
+.scene {
+  perspective: 1600px;
+}
+
+.card {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--duration-flip);
+}
+
+.flipped {
+  transform: rotateY(180deg);
+}
+
+/* Both sides share one grid cell, so the card fits the taller one. */
+.side {
+  grid-area: 1 / 1;
+  min-width: 0;
+  padding: var(--space-md);
+  background: var(--color-background);
+  border: var(--size-border) solid var(--color-border);
+  border-radius: var(--radius-card);
+  backface-visibility: hidden;
+}
+
+.back {
+  display: grid;
+  place-items: center;
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}

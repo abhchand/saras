@@ -16,9 +16,10 @@ overstimulating.
 - `yarn run dev`: dev server on `localhost:7001`
 - `yarn run build`: type check, then production build into `docs/`
 - `yarn run typecheck`
+- `yarn run test`: Vitest unit tests, kept beside the code as `name.test.ts`
 - `yarn run lint:css`, or `yarn run lint:css:fix` to sort and fix
 
-Run `yarn run build` and `yarn run lint:css` before finishing a change.
+Run `yarn run build`, `yarn run test` and `yarn run lint:css` before finishing a change.
 
 ## Rules
 
@@ -38,6 +39,7 @@ Run `yarn run build` and `yarn run lint:css` before finishing a change.
 
 - `src/pages/<Name>/`: one folder per page
 - `src/components/<Name>/`: one folder per shared component
+- `src/lib/`: plain functions that any page can use
 - `src/styles/`: variables and base styles
 - Component styles are CSS Modules (`Name.module.css`) beside the component, with
   camelCase class names

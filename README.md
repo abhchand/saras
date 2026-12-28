@@ -41,6 +41,7 @@ change `PRODUCTION_BASE` in `vite.config.ts`.
 
 | Command                 | What it does                         |
 | ----------------------- | ------------------------------------ |
+| `yarn run test`         | Runs the unit tests                  |
 | `yarn run typecheck`    | Checks the TypeScript types          |
 | `yarn run lint:css`     | Checks the CSS, including rule order |
 | `yarn run lint:css:fix` | Fixes what it can, such as order     |

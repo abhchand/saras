@@ -1,0 +1,8 @@
+.badge {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+  background: var(--color-lavender);
+  border-radius: var(--radius-pill);
+}

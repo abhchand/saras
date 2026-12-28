@@ -1,3 +1,4 @@
+import { Button } from '../../components';
 import styles from './HomePage.module.css';
 
 export function HomePage() {
@@ -10,7 +11,10 @@ export function HomePage() {
         </div>
       </header>
       <main className={styles.content}>
-        <p>This is some sample text in our theme colors. Games are on the way!</p>
+        <p>This is some sample text in our theme colors. More games are on the way!</p>
+        <Button to="/us-states" className={styles.play}>
+          Play US States
+        </Button>
         <ul className={styles.panels}>
           <li className={`${styles.panel} ${styles.purple}`}>Deep purple</li>
           <li className={`${styles.panel} ${styles.blue}`}>Rich blue</li>

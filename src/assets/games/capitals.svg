@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<rect width="240" height="150" fill="#FFCB3D"/>
+<g transform="rotate(-7 62 62)">
+<rect x="16" y="28" width="96" height="72" rx="14" fill="#2350CC"/>
+<text x="64" y="74" text-anchor="middle" font-family="'Baloo 2 Variable', sans-serif" font-weight="800" font-size="30" fill="#FBF9F4">Ohio</text>
+</g>
+<g transform="rotate(5 166 88)">
+<rect x="106" y="54" width="118" height="72" rx="14" fill="#F0A62B" transform="translate(0 4)"/>
+<rect x="106" y="54" width="118" height="72" rx="14" fill="#FBF9F4"/>
+<text x="165" y="98" text-anchor="middle" font-family="'Baloo 2 Variable', sans-serif" font-weight="800" font-size="24" fill="#2B1458">Columbus</text>
+</g>
+</svg>

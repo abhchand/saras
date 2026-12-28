@@ -1,0 +1,37 @@
+.header {
+  overflow: hidden;
+  color: var(--color-text-inverse);
+  background: var(--color-blue);
+}
+
+.header :focus-visible {
+  outline-color: var(--color-yellow);
+}
+
+.content {
+  max-width: var(--size-content-max);
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-md) 0;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: clamp(54px, 7vw, 76px);
+}
+
+.curve {
+  display: block;
+  width: 100%;
+  height: 56px;
+  margin-bottom: -2px;
+  fill: var(--color-background);
+}

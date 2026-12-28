@@ -15,6 +15,7 @@ export { ModePicker, type Mode } from './ModePicker/ModePicker';
 export { Quiz } from './Quiz/Quiz';
 export { ResultCard } from './ResultCard/ResultCard';
 export { ScoreBadge } from './ScoreBadge/ScoreBadge';
+export { SiteFooter } from './SiteFooter/SiteFooter';
 export { SiteHeader } from './SiteHeader/SiteHeader';
 export { SpeakButton } from './SpeakButton/SpeakButton';
 export { TextInput } from './TextInput/TextInput';

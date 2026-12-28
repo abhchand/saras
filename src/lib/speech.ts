@@ -1,3 +1,5 @@
+import { playInSilentMode } from './silentMode';
+
 /** Ends the speech under way, if there is any. */
 let endCurrent: (() => void) | null = null;
 
@@ -15,7 +17,7 @@ interface SpeakOptions {
 
 /**
  * Reads text out loud in the device's own voice, instead of anything already
- * being read.
+ * being read. Call it inside a click, or iPhones won't speak.
  */
 export function speak(text: string, { onStart, onEnd }: SpeakOptions) {
   stopSpeaking();
@@ -39,6 +41,7 @@ export function speak(text: string, { onStart, onEnd }: SpeakOptions) {
   utterance.onerror = end;
 
   endCurrent = end;
+  playInSilentMode();
   speechSynthesis.speak(utterance);
 }
 

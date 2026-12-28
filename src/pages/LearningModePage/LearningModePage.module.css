@@ -1,0 +1,98 @@
+.title {
+  padding-top: var(--space-sm);
+  font-size: var(--font-size-xl);
+}
+
+.main {
+  max-width: var(--size-content-max);
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-md) var(--space-lg);
+}
+
+.intro {
+  margin-bottom: var(--space-md);
+}
+
+.slideHint {
+  display: none;
+}
+
+/* The map slides from this width down. See UsStateMap. */
+@media (width <= 1048px) {
+  .slideHint {
+    display: inline;
+  }
+}
+
+/* The card about a state */
+
+.speak {
+  flex: none;
+  height: var(--size-touch-target);
+  border-radius: var(--radius-pill);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.picture {
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.outline {
+  margin: 0 auto var(--space-xs);
+}
+
+.nickname,
+.factsTitle {
+  font-weight: var(--font-weight-heading);
+  font-size: 1.375rem;
+  font-family: var(--font-family-heading);
+}
+
+.nickname {
+  color: var(--color-blue);
+}
+
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
+  margin: var(--space-sm) 0 var(--space-md);
+}
+
+.details dt {
+  font-size: var(--font-size-sm);
+}
+
+.details dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-xs);
+  margin: var(--space-xs) 0 0;
+  padding-left: 1.25em;
+}
+
+.facts li::marker {
+  color: var(--color-blue);
+}
+
+@media (width <= 700px) {
+  .card {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .outline {
+    width: 170px;
+  }
+}

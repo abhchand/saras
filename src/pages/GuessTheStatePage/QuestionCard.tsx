@@ -1,15 +1,14 @@
-import { useState, type FormEvent } from 'react';
+import { useState } from 'react';
 import {
+  AnswerForm,
   Button,
   ChoiceButtons,
   Dialog,
   InlineSvg,
-  TextInput,
   UsMap,
 } from '../../components';
 import { getUsStateOutline } from '../../data/usStateOutlines';
 import type { UsState } from '../../data/usStates';
-import { normalizeName } from '../../lib/matchName';
 import styles from './GuessTheStatePage.module.css';
 import type { Mode } from './ModePicker';
 
@@ -72,7 +71,7 @@ export function QuestionCard({
             onChoose={onGuess}
           />
         ) : (
-          <TypedAnswer onGuess={onGuess} />
+          <AnswerForm label="Type the state’s name" onAnswer={onGuess} />
         )}
       </div>
       {isMapOpen && (
@@ -83,33 +82,5 @@ export function QuestionCard({
         </Dialog>
       )}
     </div>
-  );
-}
-
-function TypedAnswer({ onGuess }: { onGuess: (answer: string) => void }) {
-  const [text, setText] = useState('');
-  const isEmpty = normalizeName(text) === '';
-
-  function submit(event: FormEvent) {
-    event.preventDefault();
-    if (!isEmpty) onGuess(text);
-  }
-
-  return (
-    <form className={styles.typed} onSubmit={submit}>
-      {/* Browser suggestions and spell check would give the answer away. */}
-      <TextInput
-        label="Type the state’s name"
-        placeholder="Type the state’s name"
-        value={text}
-        onChange={(event) => setText(event.target.value)}
-        autoComplete="off"
-        autoCorrect="off"
-        spellCheck={false}
-      />
-      <Button type="submit" variant="purple" disabled={isEmpty}>
-        Submit
-      </Button>
-    </form>
   );
 }

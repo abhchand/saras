@@ -1,0 +1,33 @@
+.area {
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  gap: var(--space-xs);
+  align-items: center;
+  padding: var(--space-xs) var(--space-md) var(--space-xs) var(--space-xs);
+  color: var(--color-text);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-heading);
+  background: var(--color-background);
+  border: var(--size-border) solid var(--color-correct);
+  border-radius: var(--radius-pill);
+}
+
+.toast svg {
+  flex: none;
+  width: 32px;
+  fill: var(--color-correct);
+}
+
+.toast path {
+  fill: none;
+  stroke: var(--color-off-white);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}

@@ -4,7 +4,12 @@ import { HomePage } from './pages/HomePage/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage';
 import { UsStatesPage } from './pages/UsStatesPage/UsStatesPage';
 
-// Loaded on demand, because it carries the outlines of all 50 states.
+// The games load on demand, because they carry the outlines of all 50 states.
+const FillInTheMapPage = lazy(() =>
+  import('./pages/FillInTheMapPage/FillInTheMapPage').then((module) => ({
+    default: module.FillInTheMapPage,
+  })),
+);
 const GuessTheStatePage = lazy(() =>
   import('./pages/GuessTheStatePage/GuessTheStatePage').then((module) => ({
     default: module.GuessTheStatePage,
@@ -25,6 +30,10 @@ export function App() {
         <Route
           path="us-states/guess-the-state"
           element={<GuessTheStatePage />}
+        />
+        <Route
+          path="us-states/fill-in-the-map"
+          element={<FillInTheMapPage />}
         />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

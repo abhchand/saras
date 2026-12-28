@@ -21,6 +21,8 @@
   --color-border: var(--color-lavender);
   --color-correct: var(--color-green);
   --color-wrong: var(--color-red);
+  --color-named: var(--color-cyan);
+  --color-missed: var(--color-yellow-dark);
   --color-backdrop: rgb(43 20 88 / 60%);
 
   /* Typography */
@@ -53,5 +55,6 @@
 
   /* Motion */
   --duration-flip: 0.5s;
+  --duration-bounce: 0.45s;
   --duration-hover: 0.2s;
 }

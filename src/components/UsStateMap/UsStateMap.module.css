@@ -1,0 +1,133 @@
+.wrapper {
+  position: relative;
+}
+
+.popup {
+  --popup-width: 340px;
+  --popup-gap: var(--space-xs);
+
+  position: absolute;
+  top: calc(var(--popup-top) + var(--popup-gap));
+  bottom: calc(var(--popup-bottom) + var(--popup-gap));
+  left: clamp(
+    var(--space-sm),
+    var(--popup-x) - var(--popup-width) / 2,
+    100% - var(--popup-width) - var(--space-sm)
+  );
+  z-index: 1;
+  width: var(--popup-width);
+}
+
+.hint {
+  display: none;
+}
+
+.frame {
+  position: relative;
+}
+
+/* Stays in view, and takes no room, while the page scrolls past the map. */
+.overlay {
+  position: sticky;
+  top: var(--space-sm);
+  z-index: 1;
+  height: 0;
+  pointer-events: none;
+}
+
+.overlay > * {
+  transform: translateY(var(--space-sm));
+}
+
+.scroller {
+  overflow: auto hidden;
+  background: var(--color-blue);
+  border-radius: var(--radius-panel);
+}
+
+.map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.state {
+  fill: var(--color-off-white);
+  stroke: var(--color-purple);
+  stroke-linejoin: round;
+  stroke-width: 1px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.state:focus {
+  outline: none;
+}
+
+.empty {
+  cursor: pointer;
+}
+
+/* Touch screens would leave the last state tapped looking hovered. */
+@media (hover: hover) {
+  .empty:hover {
+    fill: var(--color-lavender);
+  }
+}
+
+.empty:focus-visible {
+  fill: var(--color-lavender);
+  stroke-width: 4px;
+}
+
+.selected {
+  fill: var(--color-yellow);
+}
+
+.named {
+  fill: var(--color-named);
+}
+
+.missed {
+  fill: var(--color-missed);
+}
+
+.leader {
+  pointer-events: none;
+  stroke: var(--color-off-white);
+  stroke-width: 1.5px;
+}
+
+.name {
+  font-weight: 700;
+  font-family: var(--font-family-heading);
+  pointer-events: none;
+  fill: var(--color-text);
+  text-anchor: middle;
+}
+
+/* Any narrower and the names are too small to read, so the map slides. */
+@media (width <= 1048px) {
+  .popup,
+  .hint {
+    position: sticky;
+    inset: var(--space-xs) auto auto;
+    z-index: 2;
+    display: grid;
+    align-items: center;
+    width: auto;
+    min-height: var(--dock-height);
+    margin-bottom: var(--space-sm);
+  }
+
+  .wrapper {
+    --dock-height: 128px;
+  }
+
+  .overlay {
+    top: calc(var(--dock-height) + var(--space-md));
+  }
+
+  .map {
+    width: 1000px;
+  }
+}

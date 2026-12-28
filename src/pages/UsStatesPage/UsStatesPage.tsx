@@ -24,9 +24,9 @@ const games: Game[] = [
   },
   {
     name: 'Fill in the Map',
-    description:
-      'Start with an empty map and type every state you can remember.',
+    description: 'Click a state on the empty map and type its name.',
     picture: fillInTheMap,
+    to: '/us-states/fill-in-the-map',
   },
   {
     name: 'Capitals',

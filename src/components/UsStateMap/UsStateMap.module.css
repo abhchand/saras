@@ -63,18 +63,21 @@
   outline: none;
 }
 
-.empty {
+.empty,
+.labeled {
   cursor: pointer;
 }
 
 /* Touch screens would leave the last state tapped looking hovered. */
 @media (hover: hover) {
-  .empty:hover {
+  .empty:hover,
+  .labeled:hover {
     fill: var(--color-lavender);
   }
 }
 
-.empty:focus-visible {
+.empty:focus-visible,
+.labeled:focus-visible {
   fill: var(--color-lavender);
   stroke-width: 4px;
 }

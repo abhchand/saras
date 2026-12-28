@@ -3,15 +3,16 @@ import fillInTheMap from '../../assets/games/fill-in-the-map.svg?raw';
 import guessTheState from '../../assets/games/guess-the-state.svg?raw';
 import learningMode from '../../assets/games/learning-mode.svg?raw';
 import hero from '../../assets/collections/us-states.svg';
-import { Badge, Button, InlineSvg, SiteHeader } from '../../components';
+import { Button, InlineSvg, SiteHeader } from '../../components';
 import styles from './UsStatesPage.module.css';
 
 interface Game {
   name: string;
   description: string;
   picture: string;
-  /** Where to play it. Games without one are marked "Coming soon". */
-  to?: string;
+  to: string;
+  /** What its button says, if not "Play". */
+  action?: string;
 }
 
 const games: Game[] = [
@@ -40,6 +41,8 @@ const games: Game[] = [
     description:
       'Choose any state on the map to read about it. No score, no rush.',
     picture: learningMode,
+    to: '/us-states/learning-mode',
+    action: 'Explore',
   },
 ];
 
@@ -66,7 +69,7 @@ export function UsStatesPage() {
             </tr>
           </thead>
           <tbody>
-            {games.map(({ name, description, picture, to }) => (
+            {games.map(({ name, description, picture, to, action = 'Play' }) => (
               <tr key={name}>
                 <td className={styles.picture}>
                   <InlineSvg svg={picture} />
@@ -76,17 +79,13 @@ export function UsStatesPage() {
                 </th>
                 <td className={styles.description}>{description}</td>
                 <td className={styles.action}>
-                  {to ? (
-                    <Button
-                      to={to}
-                      variant="purple"
-                      aria-label={`Play ${name}`}
-                    >
-                      Play
-                    </Button>
-                  ) : (
-                    <Badge>Coming soon</Badge>
-                  )}
+                  <Button
+                    to={to}
+                    variant="purple"
+                    aria-label={`${action} ${name}`}
+                  >
+                    {action}
+                  </Button>
                 </td>
               </tr>
             ))}

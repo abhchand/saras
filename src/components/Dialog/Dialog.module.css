@@ -1,5 +1,5 @@
 .dialog {
-  width: min(var(--size-content-max), 100vw - 2 * var(--space-sm));
+  width: min(var(--dialog-width), 100vw - 2 * var(--space-sm));
   max-width: none;
   padding: 0;
   color: var(--color-text);
@@ -8,18 +8,37 @@
   border-radius: var(--radius-panel);
 }
 
+.wide {
+  --dialog-width: var(--size-content-max);
+}
+
+.narrow {
+  --dialog-width: 820px;
+}
+
 .dialog::backdrop {
   background: var(--color-backdrop);
 }
 
 .content {
-  padding: var(--space-md);
+  padding: 0 var(--space-md) var(--space-md);
 }
 
+/* Stays in view when the content is too tall for the screen and scrolls. */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
   display: flex;
   gap: var(--space-sm);
   align-items: center;
   justify-content: space-between;
-  margin-bottom: var(--space-md);
+  padding: var(--space-md) 0;
+  background: var(--color-background);
+}
+
+.title {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
 }

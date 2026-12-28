@@ -18,8 +18,11 @@ const LINE_HEIGHT = 0.95;
 const BASELINE = 0.33;
 const BOX_HEIGHT = 26;
 
-/** `named` and `missed` states show their name. The others can be clicked. */
-export type StateLook = 'empty' | 'selected' | 'named' | 'missed';
+/**
+ * `empty` and `labeled` states can be clicked. All but `empty` and `selected`
+ * states show their name.
+ */
+export type StateLook = 'empty' | 'labeled' | 'selected' | 'named' | 'missed';
 
 const names = new Map(
   usStates.map(({ abbreviation, name }) => [abbreviation, name]),
@@ -37,12 +40,12 @@ interface UsStateMapProps {
   looks: Partial<Record<string, StateLook>>;
   onSelect: (abbreviation: string) => void;
   /** Called when a click lands on the map but not on a state to select. */
-  onDeselect: () => void;
+  onDeselect?: () => void;
   /**
    * Shown beside the `selected` state. On small screens it is above the map
    * instead, clear of the on-screen keyboard.
    */
-  popup: ReactNode;
+  popup?: ReactNode;
   /** Takes the place of `popup` on small screens when no state is selected. */
   hint?: ReactNode;
   /** Shown over the top of the map. */
@@ -60,17 +63,19 @@ export function UsStateMap({
 }: UsStateMapProps) {
   const states = usMapShapes.map((shape, index) => {
     const look = looks[shape.abbreviation] ?? 'empty';
+    const canSelect = look === 'empty' || look === 'labeled';
     return {
       ...shape,
       number: index + 1,
       name: names.get(shape.abbreviation)!,
       label: usStateLabels[shape.abbreviation]!,
       look,
-      hasName: look === 'named' || look === 'missed',
+      hasName: look !== 'empty' && look !== 'selected',
+      canSelect,
       onClick: (event: MouseEvent) => {
-        if (look === 'empty') onSelect(shape.abbreviation);
+        if (canSelect) onSelect(shape.abbreviation);
         // A double click selects a state, and mustn't then deselect it.
-        if (look === 'empty' || look === 'selected') event.stopPropagation();
+        if (canSelect || look === 'selected') event.stopPropagation();
       },
     };
   });
@@ -102,15 +107,15 @@ export function UsStateMap({
                 id={`us-state-${abbreviation}`}
                 className={`${styles.state} ${styles[look]}`}
                 d={path}
-                role={look === 'empty' ? 'button' : 'img'}
-                tabIndex={look === 'empty' ? 0 : -1}
+                role={state.canSelect ? 'button' : 'img'}
+                tabIndex={state.canSelect ? 0 : -1}
                 aria-label={describe(look, state.name, state.number)}
                 onClick={onClick}
                 onKeyDown={(event: KeyboardEvent) => {
                   if (event.key !== 'Enter' && event.key !== ' ') return;
                   // Otherwise Space scrolls the page.
                   event.preventDefault();
-                  if (look === 'empty') onSelect(abbreviation);
+                  if (state.canSelect) onSelect(abbreviation);
                 }}
               />
             ))}
@@ -139,7 +144,7 @@ export function UsStateMap({
 }
 
 function describe(look: StateLook, name: string, number: number) {
-  if (look === 'named') return name;
+  if (look === 'named' || look === 'labeled') return name;
   if (look === 'missed') return `${name}, missed`;
   return `State ${number}, not named yet`;
 }

@@ -3,7 +3,7 @@ import planets from '../../assets/collections/planets.svg?raw';
 import timesTables from '../../assets/collections/times-tables.svg?raw';
 import usStates from '../../assets/collections/us-states.svg?raw';
 import hero from '../../assets/home-hero.svg';
-import { CollectionCard, CurvedHeader, Logo } from '../../components';
+import { Badge, CollectionCard, CurvedHeader, Logo } from '../../components';
 import styles from './HomePage.module.css';
 
 export function HomePage() {
@@ -13,37 +13,43 @@ export function HomePage() {
         <div className={styles.intro}>
           <div className={styles.titles}>
             <Logo />
+            <p className={styles.tagline}>Learning games for curious kids</p>
             <h1 className={styles.title}>What do you want to learn today?</h1>
           </div>
           <img className={styles.hero} src={hero} alt="" />
         </div>
       </CurvedHeader>
-      <main className={styles.collections}>
-        <CollectionCard
-          name="US States"
-          description="All 50, from Alabama to Wyoming"
-          picture={usStates}
-          color="blue"
-          to="/us-states"
-        />
-        <CollectionCard
-          name="Planets"
-          description="Eight worlds that circle the Sun"
-          picture={planets}
-          color="purple"
-        />
-        <CollectionCard
-          name="Times Tables"
-          description="From 1 × 1 up to 12 × 12"
-          picture={timesTables}
-          color="yellow"
-        />
-        <CollectionCard
-          name="Countries of the World"
-          description="Find them all around the globe"
-          picture={countries}
-          color="cyan"
-        />
+      <main className={styles.content}>
+        <p className={styles.ages}>
+          <Badge>Ages 5 and up</Badge>
+        </p>
+        <div className={styles.collections}>
+          <CollectionCard
+            name="US States"
+            description="All 50, from Alabama to Wyoming"
+            picture={usStates}
+            color="blue"
+            to="/us-states"
+          />
+          <CollectionCard
+            name="Planets"
+            description="Eight worlds that circle the Sun"
+            picture={planets}
+            color="purple"
+          />
+          <CollectionCard
+            name="Times Tables"
+            description="From 1 × 1 up to 12 × 12"
+            picture={timesTables}
+            color="yellow"
+          />
+          <CollectionCard
+            name="Countries of the World"
+            description="Find them all around the globe"
+            picture={countries}
+            color="cyan"
+          />
+        </div>
       </main>
     </>
   );

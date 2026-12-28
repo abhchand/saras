@@ -1,13 +1,12 @@
-import type { UsState } from '../../data/usStates';
-import { normalizeName } from '../../lib/matchName';
+import { normalizeName } from '../lib/matchName';
+import type { UsState } from './usStates';
 
-/** Every hint for a state, leaving out any that would give its name away. */
-export function getHints(state: UsState): string[] {
+/** Hints about a state that don't mention its capital. */
+export function getUsStateHints(state: UsState): string[] {
   const otherCities = state.largestCities.filter(
     (city) => city !== state.capital,
   );
-  const hints = [
-    `The capital is ${state.capital}.`,
+  return [
     `Its nickname is ${state.nickname}.`,
     ...state.funFacts,
     ...otherCities.map((city) =>
@@ -16,6 +15,10 @@ export function getHints(state: UsState): string[] {
         : `One of its largest cities is ${city}.`,
     ),
   ];
-  const name = normalizeName(state.name);
+}
+
+/** Leaves out any hints that would give the answer away. */
+export function withoutAnswer(hints: string[], answer: string): string[] {
+  const name = normalizeName(answer);
   return hints.filter((hint) => !normalizeName(hint).includes(name));
 }

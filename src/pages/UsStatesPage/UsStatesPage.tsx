@@ -29,10 +29,11 @@ const games: Game[] = [
     to: '/us-states/fill-in-the-map',
   },
   {
-    name: 'Capitals',
+    name: 'Guess the Capitals',
     description:
-      'Flip through flashcards. See a state and name its capital, or the other way around.',
+      'See a state and name its capital, or the other way around.',
     picture: capitals,
+    to: '/us-states/guess-the-capitals',
   },
   {
     name: 'Learning Mode',

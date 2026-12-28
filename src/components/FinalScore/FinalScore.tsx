@@ -1,16 +1,24 @@
 import { useEffect, useRef } from 'react';
-import { Button } from '../../components';
-import type { Score } from './Game';
-import styles from './GuessTheStatePage.module.css';
+import { Button } from '../Button/Button';
+import styles from './FinalScore.module.css';
+
+export interface Score {
+  correct: number;
+  answered: number;
+}
 
 interface FinalScoreProps {
   score: Score;
+  /** What the player was naming, such as "state". */
+  noun: string;
   onPlayAgain: () => void;
   onChangeMode: () => void;
 }
 
+/** The screen after a game. */
 export function FinalScore({
   score: { correct, answered },
+  noun,
   onPlayAgain,
   onChangeMode,
 }: FinalScoreProps) {
@@ -24,14 +32,14 @@ export function FinalScore({
       <h2 ref={headingRef} tabIndex={-1}>
         Great work!
       </h2>
-      <p className={styles.finalScore}>
+      <p className={styles.score}>
         {correct}/{answered}
       </p>
       <p>
         You named {correct} of {answered}{' '}
-        {answered === 1 ? 'state' : 'states'}.
+        {answered === 1 ? noun : `${noun}s`}.
       </p>
-      <div className={styles.finalActions}>
+      <div className={styles.actions}>
         <Button onClick={onPlayAgain}>Play again</Button>
         <Button variant="outline" onClick={onChangeMode}>
           Change mode

@@ -1,0 +1,62 @@
+.title {
+  padding-top: var(--space-sm);
+  font-size: var(--font-size-xl);
+}
+
+.main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-md) var(--space-lg);
+}
+
+.question {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.shown {
+  display: grid;
+  gap: var(--space-sm);
+  place-content: center;
+  place-items: center;
+  min-height: 220px;
+  padding: var(--space-md);
+  color: var(--color-text-inverse);
+  text-align: center;
+  background: var(--color-purple);
+  border-radius: var(--radius-panel);
+}
+
+.name {
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-xl);
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+}
+
+.outline {
+  --state-fill: var(--color-yellow);
+  --capital-fill: var(--color-off-white);
+
+  width: 220px;
+}
+
+.hint {
+  justify-self: center;
+}
+
+@media (width <= 600px) {
+  .shown {
+    min-height: 160px;
+    padding: var(--space-sm);
+  }
+
+  /* The longest names, such as Massachusetts, have to fit on one line. */
+  .name {
+    font-size: var(--font-size-lg);
+  }
+
+  .outline {
+    width: 160px;
+  }
+}

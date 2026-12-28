@@ -1,0 +1,31 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  margin-bottom: var(--space-md);
+}
+
+.progress {
+  margin-right: auto;
+}
+
+.progress:focus {
+  outline: none;
+}
+
+@media (width <= 600px) {
+  .bar {
+    flex-wrap: nowrap;
+    gap: var(--space-xs);
+  }
+
+  .progress {
+    font-size: var(--font-size-sm);
+  }
+
+  .bar > button {
+    padding: 0 var(--space-sm);
+    white-space: nowrap;
+  }
+}

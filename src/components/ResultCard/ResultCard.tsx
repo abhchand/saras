@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react';
-import { Button } from '../../components';
-import styles from './GuessTheStatePage.module.css';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Button } from '../Button/Button';
+import styles from './ResultCard.module.css';
 
 const CORRECT_MESSAGES = ['You got it!', 'Nice work!', 'That’s right!'];
 const WRONG_MESSAGES = [
@@ -15,14 +15,16 @@ function pickMessage(messages: string[]) {
 
 interface ResultCardProps {
   isCorrect: boolean;
-  stateName: string;
+  /** A sentence giving the right answer. */
+  answer: ReactNode;
   nextLabel: string;
   onNext: () => void;
 }
 
+/** Shows whether a guess was right, with a kind message and the answer. */
 export function ResultCard({
   isCorrect,
-  stateName,
+  answer,
   nextLabel,
   onNext,
 }: ResultCardProps) {
@@ -47,9 +49,7 @@ export function ResultCard({
       </svg>
       <div id="guess-result">
         <h2>{message}</h2>
-        <p>
-          This is <strong>{stateName}</strong>.
-        </p>
+        <p>{answer}</p>
       </div>
       <Button
         ref={nextRef}

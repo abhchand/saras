@@ -1,8 +1,7 @@
 import { describe, expect, it, test } from 'vitest';
 import { usStates } from '../../data/usStates';
 import { normalizeName } from '../../lib/matchName';
-import { getHints } from './hints';
-import { createQuestions } from './questions';
+import { createQuestions, getHints } from './questions';
 
 describe('getHints', () => {
   test.each(usStates)('$name has enough hints, and none name it', (state) => {

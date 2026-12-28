@@ -3,6 +3,14 @@ import { playInSilentMode } from './silentMode';
 /** Ends the speech under way, if there is any. */
 let endCurrent: (() => void) | null = null;
 
+/** Names that voices get wrong as written, spelled the way they sound. */
+const PRONUNCIATIONS: Partial<Record<string, string>> = {
+  // The capital of South Dakota, which isn't said like the French name.
+  Pierre: 'Peer',
+  // "St." can be read as "Street".
+  'St. Paul': 'Saint Paul',
+};
+
 /** Whether this browser can read text out loud. */
 export function canSpeak() {
   return 'speechSynthesis' in globalThis;
@@ -22,7 +30,9 @@ interface SpeakOptions {
 export function speak(text: string, { onStart, onEnd }: SpeakOptions) {
   stopSpeaking();
 
-  const utterance = new SpeechSynthesisUtterance(text);
+  const utterance = new SpeechSynthesisUtterance(
+    PRONUNCIATIONS[text] ?? text,
+  );
   utterance.lang = 'en-US';
   // A little slower than normal, so that new names are easy to follow.
   utterance.rate = 0.85;

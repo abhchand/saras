@@ -1,0 +1,41 @@
+:root {
+  /* Colors */
+  --color-purple: #3a1a78;
+  --color-blue: #2350cc;
+  --color-yellow: #ffcb3d;
+  --color-yellow-dark: #f0a62b;
+  --color-cyan: #86e0ea;
+  --color-off-white: #fbf9f4;
+  --color-ink: #2b1458;
+
+  /* Color roles */
+  --color-background: var(--color-off-white);
+  --color-text: var(--color-ink);
+  --color-text-inverse: var(--color-off-white);
+  --color-link: var(--color-purple);
+  --color-link-hover: var(--color-blue);
+
+  /* Typography */
+  --font-family-heading: 'Baloo 2 Variable', 'Trebuchet MS', sans-serif;
+  --font-family-body: 'Lexend Variable', verdana, sans-serif;
+  --font-size-md: 1.125rem;
+  --font-size-lg: clamp(1.75rem, 7.2vw, 2.25rem);
+  --font-size-xl: clamp(2.75rem, 5.4vw, 4.375rem);
+  --font-weight-body: 400;
+  --font-weight-heading: 800;
+  --line-height-body: 1.4;
+  --line-height-heading: 1.05;
+
+  /* Spacing */
+  --space-sm: 0.75rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+
+  /* Sizes */
+  --size-content-max: 1200px;
+  --size-touch-target: 48px;
+
+  /* Corners */
+  --radius-card: 36px;
+  --radius-pill: 999px;
+}

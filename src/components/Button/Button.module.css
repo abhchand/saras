@@ -1,0 +1,20 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--size-touch-target);
+  padding: 0 var(--space-md);
+  color: var(--color-text);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-heading);
+  text-decoration: none;
+  background: var(--color-yellow);
+  border: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--color-yellow-dark);
+}

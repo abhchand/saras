@@ -1,0 +1,46 @@
+# Saras
+
+A simple web tool that helps kids learn through games.
+
+It is a static React app. There is no back end or database.
+
+## Requirements
+
+- [Node.js](https://nodejs.org) 24 (see `.nvmrc`; `nvm use` picks it up)
+- [Yarn](https://classic.yarnpkg.com) 1.x
+
+## Run it locally
+
+```sh
+yarn install
+yarn run dev
+```
+
+Then open http://localhost:7001.
+
+## Build it
+
+```sh
+yarn run build
+```
+
+This writes the production site to `docs/`, replacing whatever was there. Don't
+put anything else in that folder. To try the build locally, run
+`yarn run preview` and open the address it prints.
+
+## Host it on GitHub Pages
+
+1. Run `yarn run build` and commit `docs/` to `main`.
+2. In the repository's **Settings > Pages**, choose **Deploy from a branch**,
+   then `main` and `/docs`.
+
+The build assumes the site lives at `/saras/`. If it moves to a custom domain,
+change `PRODUCTION_BASE` in `vite.config.ts`.
+
+## Other tasks
+
+| Command                 | What it does                         |
+| ----------------------- | ------------------------------------ |
+| `yarn run typecheck`    | Checks the TypeScript types          |
+| `yarn run lint:css`     | Checks the CSS, including rule order |
+| `yarn run lint:css:fix` | Fixes what it can, such as order     |

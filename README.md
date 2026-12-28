@@ -37,6 +37,13 @@ put anything else in that folder. To try the build locally, run
 The build assumes the site lives at `/saras/`. If it moves to a custom domain,
 change `PRODUCTION_BASE` in `vite.config.ts`.
 
+## Icons
+
+The browser tab, Apple touch and Android icons are in `public/`, and are copied
+into each build as they are. `favicon.svg` is a bolder, simpler veena that stays
+clear at small sizes, and `favicon.ico` is made from it. The larger PNGs are made
+from `src/assets/app-icon.svg`.
+
 ## Other tasks
 
 | Command                 | What it does                         |

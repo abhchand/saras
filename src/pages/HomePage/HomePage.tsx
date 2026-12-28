@@ -14,39 +14,41 @@ export function HomePage() {
           <div className={styles.titles}>
             <Logo />
             <h1 className={styles.title}>What do you want to learn today?</h1>
-            <p className={styles.ages}>
-              <Badge>Ages 5 and up</Badge>
-            </p>
           </div>
           <img className={styles.hero} src={hero} alt="" />
         </div>
       </CurvedHeader>
-      <main className={styles.collections}>
-        <CollectionCard
-          name="US States"
-          description="All 50, from Alabama to Wyoming"
-          picture={usStates}
-          color="blue"
-          to="/us-states"
-        />
-        <CollectionCard
-          name="Planets"
-          description="Eight worlds that circle the Sun"
-          picture={planets}
-          color="purple"
-        />
-        <CollectionCard
-          name="Times Tables"
-          description="From 1 × 1 up to 12 × 12"
-          picture={timesTables}
-          color="yellow"
-        />
-        <CollectionCard
-          name="Countries of the World"
-          description="Find them all around the globe"
-          picture={countries}
-          color="cyan"
-        />
+      <main className={styles.content}>
+        <p className={styles.ages}>
+          <Badge>Ages 5 and up</Badge>
+        </p>
+        <div className={styles.collections}>
+          <CollectionCard
+            name="US States"
+            description="All 50, from Alabama to Wyoming"
+            picture={usStates}
+            color="blue"
+            to="/us-states"
+          />
+          <CollectionCard
+            name="Planets"
+            description="Eight worlds that circle the Sun"
+            picture={planets}
+            color="purple"
+          />
+          <CollectionCard
+            name="Times Tables"
+            description="From 1 × 1 up to 12 × 12"
+            picture={timesTables}
+            color="yellow"
+          />
+          <CollectionCard
+            name="Countries of the World"
+            description="Find them all around the globe"
+            picture={countries}
+            color="cyan"
+          />
+        </div>
       </main>
     </>
   );

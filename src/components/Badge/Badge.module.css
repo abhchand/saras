@@ -7,7 +7,6 @@
 }
 
 .filled {
-  color: var(--color-text);
   background: var(--color-lavender);
 }
 

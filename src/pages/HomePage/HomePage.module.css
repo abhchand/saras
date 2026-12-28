@@ -15,10 +15,6 @@
   font-size: var(--font-size-xl);
 }
 
-.ages {
-  margin-top: var(--space-sm);
-}
-
 .hero {
   flex: 1 1 340px;
   min-width: 0;
@@ -26,11 +22,19 @@
   margin: 0 auto;
 }
 
+.content {
+  max-width: var(--size-content-max);
+  margin: 0 auto;
+  padding: 0 var(--space-md) var(--space-lg);
+}
+
+.ages {
+  margin-bottom: var(--space-md);
+  text-align: center;
+}
+
 .collections {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
   gap: var(--space-md);
-  max-width: var(--size-content-max);
-  margin: 0 auto;
-  padding: var(--space-md) var(--space-md) var(--space-lg);
 }

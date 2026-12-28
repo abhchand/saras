@@ -1,26 +1,49 @@
-import { Button } from '../../components';
+import countries from '../../assets/collections/countries.svg?raw';
+import planets from '../../assets/collections/planets.svg?raw';
+import timesTables from '../../assets/collections/times-tables.svg?raw';
+import usStates from '../../assets/collections/us-states.svg?raw';
+import hero from '../../assets/home-hero.svg';
+import { CollectionCard, CurvedHeader, Logo } from '../../components';
 import styles from './HomePage.module.css';
 
 export function HomePage() {
   return (
     <>
-      <header className={styles.header}>
-        <div className={styles.content}>
-          <p className={styles.siteName}>Saras</p>
-          <h1 className={styles.title}>What do you want to learn today?</h1>
+      <CurvedHeader color="purple">
+        <div className={styles.intro}>
+          <div className={styles.titles}>
+            <Logo />
+            <h1 className={styles.title}>What do you want to learn today?</h1>
+          </div>
+          <img className={styles.hero} src={hero} alt="" />
         </div>
-      </header>
-      <main className={styles.content}>
-        <p>This is some sample text in our theme colors. More games are on the way!</p>
-        <Button to="/us-states" className={styles.play}>
-          Play US States
-        </Button>
-        <ul className={styles.panels}>
-          <li className={`${styles.panel} ${styles.purple}`}>Deep purple</li>
-          <li className={`${styles.panel} ${styles.blue}`}>Rich blue</li>
-          <li className={`${styles.panel} ${styles.yellow}`}>Sunny yellow</li>
-          <li className={`${styles.panel} ${styles.cyan}`}>Light cyan</li>
-        </ul>
+      </CurvedHeader>
+      <main className={styles.collections}>
+        <CollectionCard
+          name="US States"
+          description="All 50, from Alabama to Wyoming"
+          picture={usStates}
+          color="blue"
+          to="/us-states"
+        />
+        <CollectionCard
+          name="Planets"
+          description="Eight worlds that circle the Sun"
+          picture={planets}
+          color="purple"
+        />
+        <CollectionCard
+          name="Times Tables"
+          description="From 1 × 1 up to 12 × 12"
+          picture={timesTables}
+          color="yellow"
+        />
+        <CollectionCard
+          name="Countries of the World"
+          description="Find them all around the globe"
+          picture={countries}
+          color="cyan"
+        />
       </main>
     </>
   );

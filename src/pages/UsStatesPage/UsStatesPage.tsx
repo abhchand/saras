@@ -2,7 +2,7 @@ import capitals from '../../assets/games/capitals.svg?raw';
 import fillInTheMap from '../../assets/games/fill-in-the-map.svg?raw';
 import guessTheState from '../../assets/games/guess-the-state.svg?raw';
 import learningMode from '../../assets/games/learning-mode.svg?raw';
-import hero from '../../assets/us-states-hero.svg';
+import hero from '../../assets/collections/us-states.svg';
 import { Badge, Button, InlineSvg, SiteHeader } from '../../components';
 import styles from './UsStatesPage.module.css';
 

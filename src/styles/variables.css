@@ -1,6 +1,7 @@
 :root {
   /* Colors */
   --color-purple: #3a1a78;
+  --color-purple-dark: #23104f;
   --color-blue: #2350cc;
   --color-yellow: #ffcb3d;
   --color-yellow-dark: #f0a62b;
@@ -52,4 +53,5 @@
 
   /* Motion */
   --duration-flip: 0.5s;
+  --duration-hover: 0.2s;
 }

@@ -3,6 +3,14 @@
   padding: var(--space-xs) var(--space-sm);
   font-size: var(--font-size-sm);
   white-space: nowrap;
-  background: var(--color-lavender);
   border-radius: var(--radius-pill);
+}
+
+.filled {
+  background: var(--color-lavender);
+}
+
+.outline {
+  padding-block: calc(var(--space-xs) / 2);
+  border: 2px dashed currentcolor;
 }

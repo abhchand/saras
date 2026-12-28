@@ -1,0 +1,9 @@
+.logo {
+  display: inline-block;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: clamp(54px, 7vw, 76px);
+}

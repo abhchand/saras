@@ -1,0 +1,87 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  justify-content: space-between;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+
+.blue {
+  color: var(--color-text-inverse);
+  background: var(--color-blue);
+}
+
+.purple {
+  color: var(--color-text-inverse);
+  background: var(--color-purple-dark);
+}
+
+.yellow {
+  background: var(--color-yellow);
+}
+
+.cyan {
+  background: var(--color-cyan);
+}
+
+.text {
+  padding: var(--space-md) var(--space-md) 0;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--size-touch-target);
+  margin-bottom: calc(var(--space-xs) / 2);
+}
+
+/* Stretches the link over the whole card, so a click anywhere opens it. */
+.play::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+
+.playIcon {
+  width: 1em;
+  height: 1em;
+  margin-right: var(--space-xs);
+  fill: currentcolor;
+  stroke: currentcolor;
+  stroke-linejoin: round;
+  stroke-width: 2.5px;
+}
+
+.available {
+  transition: transform var(--duration-hover) ease;
+}
+
+.available:hover {
+  transform: translateY(-6px);
+}
+
+/* The whole card is the link, so the focus ring goes around it. */
+.available:has(:focus-visible) {
+  outline: 4px solid var(--color-purple);
+  outline-offset: 4px;
+}
+
+.play:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .available {
+    transition: none;
+  }
+
+  .available:hover {
+    transform: none;
+  }
+}

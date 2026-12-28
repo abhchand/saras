@@ -2,6 +2,7 @@
   "name": "saras",
   "version": "0.1.0",
   "description": "A simple web tool that helps kids learn through games",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "engines": {

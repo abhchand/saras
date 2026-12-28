@@ -1,8 +1,10 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router';
+import { SiteFooter } from './components';
 import { HomePage } from './pages/HomePage/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage';
 import { UsStatesPage } from './pages/UsStatesPage/UsStatesPage';
+import styles from './App.module.css';
 
 // These load on demand, because they carry the outlines of all 50 states.
 const FillInTheMapPage = lazy(() =>
@@ -34,24 +36,32 @@ export function App() {
 
   return (
     <Suspense>
-      <Routes>
-        <Route index element={<HomePage />} />
-        <Route path="us-states" element={<UsStatesPage />} />
-        <Route
-          path="us-states/guess-the-state"
-          element={<GuessTheStatePage />}
-        />
-        <Route
-          path="us-states/fill-in-the-map"
-          element={<FillInTheMapPage />}
-        />
-        <Route
-          path="us-states/guess-the-capitals"
-          element={<GuessTheCapitalsPage />}
-        />
-        <Route path="us-states/learning-mode" element={<LearningModePage />} />
-        <Route path="*" element={<NotFoundPage />} />
-      </Routes>
+      <div className={styles.layout}>
+        <div className={styles.page}>
+          <Routes>
+            <Route index element={<HomePage />} />
+            <Route path="us-states" element={<UsStatesPage />} />
+            <Route
+              path="us-states/guess-the-state"
+              element={<GuessTheStatePage />}
+            />
+            <Route
+              path="us-states/fill-in-the-map"
+              element={<FillInTheMapPage />}
+            />
+            <Route
+              path="us-states/guess-the-capitals"
+              element={<GuessTheCapitalsPage />}
+            />
+            <Route
+              path="us-states/learning-mode"
+              element={<LearningModePage />}
+            />
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+        </div>
+        <SiteFooter />
+      </div>
     </Suspense>
   );
 }

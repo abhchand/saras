@@ -45,3 +45,9 @@ change `PRODUCTION_BASE` in `vite.config.ts`.
 | `yarn run typecheck`    | Checks the TypeScript types          |
 | `yarn run lint:css`     | Checks the CSS, including rule order |
 | `yarn run lint:css:fix` | Fixes what it can, such as order     |
+
+## License
+
+Saras is open source under the [MIT license](LICENSE). You are free to use, copy
+and change it. If you do, keep the license file, which credits this project and
+links to this repository.

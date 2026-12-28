@@ -1,0 +1,15 @@
+.score {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 5rem;
+  min-height: var(--size-touch-target);
+  padding: 0 var(--space-sm);
+  color: var(--color-yellow);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-lg);
+  font-family: var(--font-family-heading);
+  line-height: 1;
+  background: var(--color-purple);
+  border-radius: var(--radius-pill);
+}

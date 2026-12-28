@@ -21,6 +21,10 @@
   font-size: var(--font-size-xl);
 }
 
+.play {
+  margin-top: var(--space-md);
+}
+
 .panels {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));

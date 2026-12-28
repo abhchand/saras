@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<rect width="240" height="150" fill="#3A1A78"/>
+<g transform="translate(120 75) scale(2.77) translate(-295 -169.7)">
+<path transform="translate(1.5 2.5)" d="M275.6,151.8L285.0,150.7L293.9,149.4L292.6,152.6L308.5,165.7L314.4,173.8L312.0,186.4L306.3,188.5L285.6,189.9L284.3,187.5L283.8,175.9L280.9,170.8Z" fill="#23104F"/>
+<path d="M275.6,151.8L285.0,150.7L293.9,149.4L292.6,152.6L308.5,165.7L314.4,173.8L312.0,186.4L306.3,188.5L285.6,189.9L284.3,187.5L283.8,175.9L280.9,170.8Z" fill="#FFCB3D" stroke="#FFCB3D" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<text x="121" y="101" text-anchor="middle" font-family="'Baloo 2 Variable', sans-serif" font-weight="800" font-size="72" fill="#3A1A78">?</text>
+</svg>

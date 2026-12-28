@@ -1,0 +1,111 @@
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-lg);
+  align-items: center;
+}
+
+.titles {
+  flex: 1 1 320px;
+  padding: var(--space-md) 0;
+}
+
+.title {
+  margin-bottom: var(--space-xs);
+  font-size: var(--font-size-xl);
+}
+
+.hero {
+  flex: 1 1 340px;
+  min-width: 0;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.main {
+  max-width: var(--size-content-max);
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-md) var(--space-lg);
+}
+
+.games {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.games td,
+.games th {
+  padding: var(--space-md) var(--space-sm);
+}
+
+.games thead :is(td, th) {
+  padding-top: 0;
+  padding-bottom: 0;
+  font-weight: var(--font-weight-body);
+  font-size: var(--font-size-sm);
+}
+
+.games tbody tr + tr {
+  border-top: var(--size-border) solid var(--color-border);
+}
+
+.games .picture {
+  width: 216px;
+  padding-left: 0;
+}
+
+.picture svg {
+  border-radius: var(--radius-panel);
+}
+
+.games .name {
+  width: 250px;
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-lg);
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+}
+
+.games .action {
+  padding-right: 0;
+  text-align: right;
+}
+
+/* On phones each game becomes a card: picture, name and button, description. */
+@media (width <= 760px) {
+  .games,
+  .games tbody {
+    display: block;
+  }
+
+  .games thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .games tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-sm);
+    align-items: center;
+    padding: var(--space-md) 0;
+  }
+
+  .games tbody :is(td, th) {
+    width: auto;
+    padding: 0;
+  }
+
+  .games .picture,
+  .games .description {
+    grid-column: 1 / -1;
+  }
+
+  .games .description {
+    order: 1;
+  }
+}

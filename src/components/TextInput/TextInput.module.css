@@ -1,0 +1,11 @@
+.input {
+  width: 100%;
+  min-height: var(--size-touch-target);
+  padding: 0 var(--space-sm);
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-body);
+  background: var(--color-background);
+  border: var(--size-border) solid var(--color-purple);
+  border-radius: var(--space-sm);
+}

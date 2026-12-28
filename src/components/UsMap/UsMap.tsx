@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
 import usMap from '../../assets/us-map.svg?raw';
+import { usMapShapes } from '../../data/usMapShapes';
 import { InlineSvg } from '../InlineSvg/InlineSvg';
 import styles from './UsMap.module.css';
 
@@ -11,16 +12,12 @@ const RING_RADIUS = 34;
 
 /** The middle of a state, if it is small enough to need a ring around it. */
 function findTinyState(abbreviation: string) {
-  const path = usMap.match(
-    new RegExp(`data-state="${abbreviation}"[^>]* d="([^"]+)"`),
-  )?.[1];
-  if (!path) return null;
+  const shape = usMapShapes.find(
+    (shape) => shape.abbreviation === abbreviation,
+  );
+  if (!shape) return null;
 
-  const points = [...path.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)];
-  const xs = points.map((point) => Number(point[1]));
-  const ys = points.map((point) => Number(point[2]));
-  const [left, right] = [Math.min(...xs), Math.max(...xs)];
-  const [top, bottom] = [Math.min(...ys), Math.max(...ys)];
+  const { left, top, right, bottom } = shape.box;
   if (Math.max(right - left, bottom - top) > TINY_STATE_SIZE) return null;
   return { x: (left + right) / 2, y: (top + bottom) / 2 };
 }

@@ -4,9 +4,10 @@ import { defineConfig, type Plugin } from 'vite';
 
 const OUT_DIR = 'docs';
 
-// GitHub Pages serves this site from https://abhchand.github.io/saras/.
-// Change to '/' if the site moves to a custom domain.
-const PRODUCTION_BASE = '/saras/';
+// GitHub Pages serves this site from the root of https://saras.kids/. The domain
+// is set in public/CNAME, which each build copies into docs/. Without a custom
+// domain, the site would live at /saras/ and this would need to match.
+const PRODUCTION_BASE = '/';
 
 // GitHub Pages has no rewrite rules, so opening a nested route directly looks
 // for a file that isn't there. Pages then serves 404.html. Making that a copy

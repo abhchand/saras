@@ -32,8 +32,10 @@ Run `yarn run build`, `yarn run test` and `yarn run lint:css` before finishing a
   animation, misc. Stylelint enforces this.
 - **Never edit `docs/` by hand.** It is build output for GitHub Pages, and each
   build empties it.
-- **Keep paths base-aware.** The live site is served from `/saras/`, not `/`. Use
-  react-router links and imported assets, not hard-coded absolute URLs.
+- **Keep paths base-aware.** The live site is at the root of https://saras.kids,
+  but use react-router links and imported assets, not hard-coded absolute URLs.
+- **Keep `public/CNAME`.** It sets the live domain. Each build copies it into
+  `docs/`.
 
 ## Layout
 

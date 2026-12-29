@@ -34,8 +34,13 @@ put anything else in that folder. To try the build locally, run
 2. In the repository's **Settings > Pages**, choose **Deploy from a branch**,
    then `main` and `/docs`.
 
-The build assumes the site lives at `/saras/`. If it moves to a custom domain,
-change `PRODUCTION_BASE` in `vite.config.ts`.
+The site is served from https://saras.kids. GitHub Pages reads that domain from
+`docs/CNAME`, which each build copies from `public/CNAME`. To change the domain,
+edit `public/CNAME`, not the copy in `docs/`, and update it in **Settings >
+Pages** too.
+
+The build assumes the site lives at the root of its domain. If it moves to a
+subfolder, change `PRODUCTION_BASE` in `vite.config.ts`.
 
 ## Icons
 

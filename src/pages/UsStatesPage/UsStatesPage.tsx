@@ -4,6 +4,7 @@ import guessTheState from '../../assets/games/guess-the-state.svg?raw';
 import learningMode from '../../assets/games/learning-mode.svg?raw';
 import hero from '../../assets/collections/us-states.svg';
 import { Button, InlineSvg, SiteHeader } from '../../components';
+import { usePageTitle } from '../../lib/usePageTitle';
 import styles from './UsStatesPage.module.css';
 
 interface Game {
@@ -47,6 +48,8 @@ const games: Game[] = [
 ];
 
 export function UsStatesPage() {
+  usePageTitle('US States');
+
   return (
     <>
       <SiteHeader backTo="/" backLabel="Home">

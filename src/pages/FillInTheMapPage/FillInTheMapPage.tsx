@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { SiteHeader } from '../../components';
+import { usePageTitle } from '../../lib/usePageTitle';
 import styles from './FillInTheMapPage.module.css';
 import { Game } from './Game';
 
 export function FillInTheMapPage() {
+  usePageTitle('Fill in the Map');
   const [gamesPlayed, setGamesPlayed] = useState(0);
 
   return (

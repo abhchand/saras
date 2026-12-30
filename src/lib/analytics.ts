@@ -1,34 +1,16 @@
 /**
- * Games live one level below their collection, such as /math/basic-arithmetic.
- * Visits to them are never measured.
+ * Starts Plausible, which then counts each page the visitor opens. Rounds within
+ * a game don't change the address, so a game counts once each time it is opened.
+ * Does nothing in development, or in a build with an empty
+ * PLAUSIBLE_ANALYTICS_KEY.
  */
-export function isGamePath(pathname: string) {
-  return pathname.split('/').filter(Boolean).length > 1;
-}
-
-let started = false;
-
-/**
- * Starts Plausible on the first page that isn't a game. From then on, Plausible
- * notices each page change by itself. Does nothing in development, or in a
- * build made without PLAUSIBLE_ANALYTICS_KEY.
- */
-export async function startAnalytics(pathname: string) {
+export async function startAnalytics() {
   const domain = import.meta.env.PLAUSIBLE_ANALYTICS_KEY;
   if (!import.meta.env.PROD || !domain) return;
-  if (started || isGamePath(pathname)) return;
-  started = true;
 
   try {
     const { init } = await import('@plausible-analytics/tracker');
-    init({
-      domain,
-      // The script can't be unloaded when a child goes from a list of games into
-      // a game. Dropping the page view here also stops Plausible from timing
-      // that page, so nothing is sent until they leave the game.
-      transformRequest: (payload) =>
-        isGamePath(new URL(payload.u).pathname) ? null : payload,
-    });
+    init({ domain });
   } catch {
     // An ad blocker or a lost connection. The site works without analytics.
   }

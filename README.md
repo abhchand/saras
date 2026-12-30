@@ -47,8 +47,8 @@ subfolder, change `PRODUCTION_BASE` in `vite.config.ts`.
 [Plausible](https://plausible.io) counts page visits. Its script comes from the
 `@plausible-analytics/tracker` package and is served from this site, under
 `/analytics`. The visits themselves are sent to `plausible.io`, because GitHub
-Pages can't pass requests on. Games are never measured, only the pages around
-them.
+Pages can't pass requests on. Every page is counted. A game counts once each time
+it is opened, however many rounds are played.
 
 `PLAUSIBLE_ANALYTICS_KEY` is the site's domain in Plausible. It defaults to
 `saras.kids`, in `.env`, and is visible in the built site, so it isn't a secret.

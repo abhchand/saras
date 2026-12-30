@@ -1,7 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router';
 import { SiteFooter } from './components';
-import { startAnalytics } from './lib/analytics';
 import { BasicArithmeticPage } from './pages/BasicArithmeticPage/BasicArithmeticPage';
 import { HomePage } from './pages/HomePage/HomePage';
 import { MathPage } from './pages/MathPage/MathPage';
@@ -35,7 +34,6 @@ export function App() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
-    void startAnalytics(pathname);
   }, [pathname]);
 
   return (

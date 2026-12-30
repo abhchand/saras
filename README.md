@@ -50,16 +50,17 @@ subfolder, change `PRODUCTION_BASE` in `vite.config.ts`.
 Pages can't pass requests on. Games are never measured, only the pages around
 them.
 
-Set `PLAUSIBLE_ANALYTICS_KEY` when building, to the site's domain as it appears
-in Plausible:
+`PLAUSIBLE_ANALYTICS_KEY` is the site's domain in Plausible. It defaults to
+`saras.kids`, in `.env`, and is visible in the built site, so it isn't a secret.
+To override it, set it in the shell or in a `.env.local` file, which git ignores.
+An empty value builds the site without analytics:
 
 ```sh
-PLAUSIBLE_ANALYTICS_KEY=saras.kids yarn run build
+PLAUSIBLE_ANALYTICS_KEY= yarn run build
 ```
 
-Or put that setting in a `.env.local` file, which git ignores. A build without it
-prints a warning and leaves analytics out. The value is visible in the built
-site, so it isn't a secret.
+If you host your own copy of this site, change the value in `.env`, or your visits
+will be counted as this site's.
 
 ## Icons
 

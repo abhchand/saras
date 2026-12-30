@@ -32,7 +32,7 @@ function checkAnalyticsKey(): Plugin {
       const key: string | undefined = env.PLAUSIBLE_ANALYTICS_KEY;
       if (!key) {
         logger.warn(
-          'PLAUSIBLE_ANALYTICS_KEY is not set, so this build has no analytics.',
+          'PLAUSIBLE_ANALYTICS_KEY is empty, so this build has no analytics.',
         );
       } else if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(key)) {
         throw new Error(
@@ -46,7 +46,7 @@ function checkAnalyticsKey(): Plugin {
 export default defineConfig(({ command, isPreview }) => ({
   base: command === 'build' || isPreview ? PRODUCTION_BASE : '/',
   plugins: [react(), githubPagesFallback(), checkAnalyticsKey()],
-  // Lets the app read PLAUSIBLE_ANALYTICS_KEY, from the shell or a .env file.
+  // Lets the app read PLAUSIBLE_ANALYTICS_KEY, from the shell or .env.
   envPrefix: ['VITE_', 'PLAUSIBLE_ANALYTICS_KEY'],
   server: {
     port: 7001,

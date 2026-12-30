@@ -1,0 +1,45 @@
+.pad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-xs);
+}
+
+.key {
+  min-height: 60px;
+  padding: 0;
+  color: var(--color-text);
+  font-weight: var(--font-weight-heading);
+  font-size: 1.75rem;
+  font-family: var(--font-family-heading);
+  background: var(--color-lavender);
+  border: var(--size-border) solid var(--color-border);
+  border-radius: var(--radius-key);
+  cursor: pointer;
+
+  /* Quick taps on one key shouldn't zoom the page. */
+  touch-action: manipulation;
+}
+
+.key:hover {
+  border-color: var(--color-purple);
+}
+
+.erase {
+  display: grid;
+  place-items: center;
+  background: var(--color-background);
+}
+
+.erase svg {
+  width: 34px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.6px;
+}
+
+.pad > .submit {
+  padding: 0;
+  border-radius: var(--radius-key);
+}

@@ -31,7 +31,12 @@ export function CollectionCard({
         <div className={styles.heading}>
           <h2>{name}</h2>
           {to ? (
-            <Button to={to} className={styles.play} aria-label={`Play ${name}`}>
+            <Button
+              to={to}
+              variant={color === 'yellow' ? 'purple' : 'yellow'}
+              className={styles.play}
+              aria-label={`Play ${name}`}
+            >
               <svg
                 className={styles.playIcon}
                 viewBox="0 0 16 16"

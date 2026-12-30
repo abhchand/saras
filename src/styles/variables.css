@@ -3,9 +3,11 @@
   --color-purple: #3a1a78;
   --color-purple-dark: #23104f;
   --color-blue: #2350cc;
+  --color-blue-dark: #173a9e;
   --color-yellow: #ffcb3d;
   --color-yellow-dark: #f0a62b;
   --color-cyan: #86e0ea;
+  --color-cyan-dark: #4fbfd0;
   --color-off-white: #fbf9f4;
   --color-ink: #2b1458;
   --color-lavender: #e3daf6;
@@ -50,6 +52,7 @@
   --size-border: 3px;
 
   /* Corners */
+  --radius-key: 18px;
   --radius-panel: 24px;
   --radius-card: 36px;
   --radius-pill: 999px;

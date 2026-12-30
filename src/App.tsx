@@ -1,7 +1,9 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router';
 import { SiteFooter } from './components';
+import { BasicArithmeticPage } from './pages/BasicArithmeticPage/BasicArithmeticPage';
 import { HomePage } from './pages/HomePage/HomePage';
+import { MathPage } from './pages/MathPage/MathPage';
 import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage';
 import { UsStatesPage } from './pages/UsStatesPage/UsStatesPage';
 import styles from './App.module.css';
@@ -56,6 +58,11 @@ export function App() {
             <Route
               path="us-states/learning-mode"
               element={<LearningModePage />}
+            />
+            <Route path="math" element={<MathPage />} />
+            <Route
+              path="math/basic-arithmetic"
+              element={<BasicArithmeticPage />}
             />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

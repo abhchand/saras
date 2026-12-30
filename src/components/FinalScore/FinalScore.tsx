@@ -9,8 +9,8 @@ export interface Score {
 
 interface FinalScoreProps {
   score: Score;
-  /** What the player was naming, such as "state". */
-  noun: string;
+  /** What the player was naming, such as "state", if they named things. */
+  noun?: string;
   onPlayAgain: () => void;
   onChangeMode: () => void;
 }
@@ -36,8 +36,9 @@ export function FinalScore({
         {correct}/{answered}
       </p>
       <p>
-        You named {correct} of {answered}{' '}
-        {answered === 1 ? noun : `${noun}s`}.
+        {noun
+          ? `You named ${correct} of ${answered} ${answered === 1 ? noun : `${noun}s`}.`
+          : `You got ${correct} of ${answered} right.`}
       </p>
       <div className={styles.actions}>
         <Button onClick={onPlayAgain}>Play again</Button>

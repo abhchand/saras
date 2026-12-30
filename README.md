@@ -42,6 +42,25 @@ Pages** too.
 The build assumes the site lives at the root of its domain. If it moves to a
 subfolder, change `PRODUCTION_BASE` in `vite.config.ts`.
 
+## Analytics
+
+[Plausible](https://plausible.io) counts page visits. Its script comes from the
+`@plausible-analytics/tracker` package and is served from this site, under
+`/analytics`. The visits themselves are sent to `plausible.io`, because GitHub
+Pages can't pass requests on. Games are never measured, only the pages around
+them.
+
+Set `PLAUSIBLE_ANALYTICS_KEY` when building, to the site's domain as it appears
+in Plausible:
+
+```sh
+PLAUSIBLE_ANALYTICS_KEY=saras.kids yarn run build
+```
+
+Or put that setting in a `.env.local` file, which git ignores. A build without it
+prints a warning and leaves analytics out. The value is visible in the built
+site, so it isn't a secret.
+
 ## Icons
 
 The browser tab, Apple touch and Android icons are in `public/`, and are copied

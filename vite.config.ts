@@ -22,9 +22,32 @@ function githubPagesFallback(): Plugin {
   };
 }
 
+// The key ends up in the public site, so it isn't a secret. It names the site in
+// Plausible, which silently drops events for a name it doesn't know.
+function checkAnalyticsKey(): Plugin {
+  return {
+    name: 'check-analytics-key',
+    apply: 'build',
+    configResolved({ env, logger }) {
+      const key: string | undefined = env.PLAUSIBLE_ANALYTICS_KEY;
+      if (!key) {
+        logger.warn(
+          'PLAUSIBLE_ANALYTICS_KEY is not set, so this build has no analytics.',
+        );
+      } else if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(key)) {
+        throw new Error(
+          `PLAUSIBLE_ANALYTICS_KEY must be the site's domain in Plausible, such as saras.kids, not "${key}".`,
+        );
+      }
+    },
+  };
+}
+
 export default defineConfig(({ command, isPreview }) => ({
   base: command === 'build' || isPreview ? PRODUCTION_BASE : '/',
-  plugins: [react(), githubPagesFallback()],
+  plugins: [react(), githubPagesFallback(), checkAnalyticsKey()],
+  // Lets the app read PLAUSIBLE_ANALYTICS_KEY, from the shell or a .env file.
+  envPrefix: ['VITE_', 'PLAUSIBLE_ANALYTICS_KEY'],
   server: {
     port: 7001,
     strictPort: true,
@@ -32,5 +55,14 @@ export default defineConfig(({ command, isPreview }) => ({
   build: {
     outDir: OUT_DIR,
     emptyOutDir: true,
+    rolldownOptions: {
+      output: {
+        // Serves Plausible's script from this site, under /analytics.
+        chunkFileNames: ({ moduleIds }) =>
+          moduleIds.some((id) => id.includes('@plausible-analytics/tracker'))
+            ? 'analytics/plausible-[hash].js'
+            : 'assets/[name]-[hash].js',
+      },
+    },
   },
 }));

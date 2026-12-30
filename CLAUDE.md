@@ -37,6 +37,11 @@ Run `yarn run build`, `yarn run test` and `yarn run lint:css` before finishing a
 - **Keep `public/CNAME`.** It sets the live domain. Each build copies it into
   `docs/`.
 
+- **Keep analytics out of games.** `src/lib/analytics.ts` treats any path below a
+  collection, such as `/math/basic-arithmetic`, as a game, so give new games a
+  path like that. Builds for the live site need `PLAUSIBLE_ANALYTICS_KEY`; see
+  the README.
+
 ## Layout
 
 - `src/pages/<Name>/`: one folder per page

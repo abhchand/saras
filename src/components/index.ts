@@ -1,9 +1,14 @@
 export { AnswerForm } from './AnswerForm/AnswerForm';
 export { Badge } from './Badge/Badge';
 export { Button } from './Button/Button';
+export { CheckboxGroup } from './CheckboxGroup/CheckboxGroup';
 export { ChoiceButtons } from './ChoiceButtons/ChoiceButtons';
 export { CloseButton } from './CloseButton/CloseButton';
 export { CollectionCard } from './CollectionCard/CollectionCard';
+export {
+  CollectionPage,
+  type CollectionGame,
+} from './CollectionPage/CollectionPage';
 export { CurvedHeader } from './CurvedHeader/CurvedHeader';
 export { Dialog } from './Dialog/Dialog';
 export { FinalScore, type Score } from './FinalScore/FinalScore';
@@ -12,6 +17,7 @@ export { HintList } from './HintList/HintList';
 export { InlineSvg } from './InlineSvg/InlineSvg';
 export { Logo } from './Logo/Logo';
 export { ModePicker, type Mode } from './ModePicker/ModePicker';
+export { NumberPad } from './NumberPad/NumberPad';
 export { Quiz } from './Quiz/Quiz';
 export { ResultCard } from './ResultCard/ResultCard';
 export { ScoreBadge } from './ScoreBadge/ScoreBadge';

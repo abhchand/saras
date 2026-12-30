@@ -22,6 +22,11 @@
   margin: 0 auto;
 }
 
+.hero > * {
+  display: block;
+  width: 100%;
+}
+
 .main {
   max-width: var(--size-content-max);
   margin: 0 auto;

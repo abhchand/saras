@@ -1,0 +1,88 @@
+.group {
+  display: grid;
+  gap: var(--space-sm);
+  text-align: center;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: center;
+  margin-top: var(--space-sm);
+}
+
+.option {
+  position: relative;
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+  min-height: 60px;
+  padding: 0 var(--space-md) 0 var(--space-sm);
+  font-weight: var(--font-weight-heading);
+  font-size: var(--font-size-md);
+  font-family: var(--font-family-heading);
+  border: var(--size-border) solid var(--color-purple);
+  border-radius: var(--radius-key);
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--color-lavender);
+}
+
+.option:has(:checked) {
+  background: var(--color-yellow);
+}
+
+/* The real checkbox covers its option, unseen, so the keyboard works. */
+.input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  border-radius: var(--radius-key);
+  cursor: pointer;
+  appearance: none;
+}
+
+.box {
+  flex: none;
+  width: 28px;
+  fill: var(--color-background);
+  stroke: var(--color-purple);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3px;
+}
+
+.box path {
+  fill: none;
+  stroke: none;
+}
+
+.input:checked + .box {
+  fill: var(--color-purple);
+}
+
+.input:checked + .box path {
+  fill: none;
+  stroke: var(--color-off-white);
+}
+
+.note {
+  font-size: var(--font-size-sm);
+}
+
+@media (width <= 600px) {
+  .options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-xs);
+  }
+
+  .option {
+    gap: var(--space-xs);
+    padding: 0 0 0 var(--space-xs);
+    font-size: var(--font-size-sm);
+  }
+}

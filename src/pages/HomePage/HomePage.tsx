@@ -1,6 +1,6 @@
 import countries from '../../assets/collections/countries.svg?raw';
+import math from '../../assets/collections/math.svg?raw';
 import planets from '../../assets/collections/planets.svg?raw';
-import timesTables from '../../assets/collections/times-tables.svg?raw';
 import usStates from '../../assets/collections/us-states.svg?raw';
 import hero from '../../assets/home-hero.svg';
 import { Badge, CollectionCard, CurvedHeader, Logo } from '../../components';
@@ -41,10 +41,11 @@ export function HomePage() {
             color="purple"
           />
           <CollectionCard
-            name="Times Tables"
-            description="From 1 × 1 up to 12 × 12"
-            picture={timesTables}
+            name="Math"
+            description="Add, subtract, multiply and divide"
+            picture={math}
             color="yellow"
+            to="/math"
           />
           <CollectionCard
             name="Countries of the World"

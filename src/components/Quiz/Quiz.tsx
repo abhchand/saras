@@ -19,6 +19,8 @@ interface QuizProps<Question> {
   /** A sentence giving the right answer, for the back of the card. */
   renderAnswer: (question: Question) => ReactNode;
   onFinish: (score: Score) => void;
+  /** Set this if each question puts the focus in its own answer box. */
+  focusesAnswer?: boolean;
 }
 
 /** A game of cards with one guess each, a running score and a way to stop. */
@@ -28,6 +30,7 @@ export function Quiz<Question>({
   renderQuestion,
   renderAnswer,
   onFinish,
+  focusesAnswer = false,
 }: QuizProps<Question>) {
   /** Whether each guess so far was right, oldest first. */
   const [results, setResults] = useState<boolean[]>([]);
@@ -36,8 +39,8 @@ export function Quiz<Question>({
 
   // Start each question at the top, for keyboards, screen readers and phones.
   useEffect(() => {
-    progressRef.current?.focus();
-  }, [index]);
+    if (!focusesAnswer) progressRef.current?.focus();
+  }, [index, focusesAnswer]);
 
   const question = questions[index]!;
   const result = results[index];

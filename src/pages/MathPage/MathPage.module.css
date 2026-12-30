@@ -1,0 +1,10 @@
+/* The picture is drawn for a yellow card, so it needs lighter colors on blue. */
+.hero {
+  --tile-a: var(--color-yellow);
+  --tile-a-shade: var(--color-yellow-dark);
+  --tile-b: var(--color-cyan);
+  --tile-b-shade: var(--color-cyan-dark);
+  --sign: var(--color-ink);
+  --sum: var(--color-off-white);
+  --answer-shade: var(--color-blue-dark);
+}

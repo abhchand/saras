@@ -70,6 +70,11 @@
   resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.164.0.tgz#68fc5fa09205eb50722dbd36c43858459f24110a"
   integrity sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g==
 
+"@plausible-analytics/tracker@^0.4.7":
+  version "0.4.7"
+  resolved "https://registry.yarnpkg.com/@plausible-analytics/tracker/-/tracker-0.4.7.tgz#af8f0960799beed6798d7553914ba3e6a8b8ab63"
+  integrity sha512-majmq1uion4uLo88Tr0eMCMfi7TY00okp3I0Vql9egFaAz6DYCW4bJaV3t5LB3BfcvW5exJpmqzROU0a1b6nAA==
+
 "@remix-run/route-pattern@^0.22.1":
   version "0.22.1"
   resolved "https://registry.yarnpkg.com/@remix-run/route-pattern/-/route-pattern-0.22.1.tgz#4937466528a59a7c9d882f725aac92536d20e010"

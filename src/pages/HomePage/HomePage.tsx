@@ -36,23 +36,11 @@ export function HomePage() {
             to="/us-states"
           />
           <CollectionCard
-            name="Planets"
-            description="Eight worlds that circle the Sun"
-            picture={planets}
-            color="purple"
-          />
-          <CollectionCard
             name="Math"
             description="Add, subtract, multiply and divide"
             picture={math}
             color="yellow"
             to="/math"
-          />
-          <CollectionCard
-            name="Countries of the World"
-            description="Find them all around the globe"
-            picture={countries}
-            color="cyan"
           />
           <CollectionCard
             name="Letters & Writing"
@@ -61,6 +49,18 @@ export function HomePage() {
             color="lavender"
             to="/letters-and-writing"
             isWide
+          />
+          <CollectionCard
+            name="Countries of the World"
+            description="Find them all around the globe"
+            picture={countries}
+            color="cyan"
+          />
+          <CollectionCard
+            name="Planets"
+            description="Eight worlds that circle the Sun"
+            picture={planets}
+            color="purple"
           />
         </div>
       </main>

@@ -34,4 +34,4 @@ export {
   UsStateMap,
   type StateLook,
 } from './UsStateMap/UsStateMap';
-export { WritingPad, type WritingProgress } from './WritingPad/WritingPad';
+export { WritingPractice } from './WritingPractice/WritingPractice';

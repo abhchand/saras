@@ -31,6 +31,12 @@ const LearningModePage = lazy(() =>
     default: module.LearningModePage,
   })),
 );
+// This carries a picture for every word.
+const LearnTheWordsPage = lazy(() =>
+  import('./pages/LearnTheWordsPage/LearnTheWordsPage').then((module) => ({
+    default: module.LearnTheWordsPage,
+  })),
+);
 
 export function App() {
   const { pathname } = useLocation();
@@ -73,6 +79,10 @@ export function App() {
             <Route
               path="letters-and-writing/learn-the-letters"
               element={<LearnTheLettersPage />}
+            />
+            <Route
+              path="letters-and-writing/learn-the-words"
+              element={<LearnTheWordsPage />}
             />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

@@ -21,6 +21,7 @@ const games: CollectionGame[] = [
     name: 'Learn the Words',
     description: 'See a picture, hear the word and write it, letter by letter.',
     picture: learnTheWords,
+    to: '/letters-and-writing/learn-the-words',
   },
 ];
 

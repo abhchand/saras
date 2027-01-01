@@ -1,11 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import {
   Button,
   HandwrittenText,
-  SpeakButton,
   Toggle,
-  WritingPad,
-  type WritingProgress,
+  WritingPractice,
 } from '../../components';
 import styles from './LearnTheLettersPage.module.css';
 
@@ -15,28 +13,6 @@ const steps: { value: Step; label: string }[] = [
   { value: 'trace', label: 'Trace it' },
   { value: 'write', label: 'Write it' },
 ];
-
-const startMessages: Record<Step, string> = {
-  trace: 'Follow the dashes from the yellow dot.',
-  write: 'No dashes now. Start at the yellow dot.',
-};
-
-function messageFor({ event, strokesDone }: WritingProgress, step: Step) {
-  switch (event) {
-    case 'started-away':
-      return 'Start at the yellow dot.';
-    case 'lifted':
-      return 'Carry on from where you stopped.';
-    case 'strayed':
-      return 'Almost! Start again at the yellow dot.';
-    case 'finished-stroke':
-      return `Nice! Now do line ${strokesDone + 1}.`;
-    case 'finished':
-      return step === 'trace'
-        ? 'You traced it! Now try it alone.'
-        : 'You wrote it all by yourself!';
-  }
-}
 
 interface PracticeProps {
   letter: string;
@@ -56,44 +32,20 @@ export function Practice({
   onLeave,
 }: PracticeProps) {
   const [step, setStep] = useState<Step>('trace');
-  const [message, setMessage] = useState(startMessages.trace);
-  const [isDone, setIsDone] = useState(false);
-  const [isDemo, setIsDemo] = useState(false);
-  /** Goes up with each new attempt, for a clean sheet of paper. */
-  const [attempt, setAttempt] = useState(0);
-
-  const headingRef = useRef<HTMLHeadingElement>(null);
-  useEffect(() => {
-    headingRef.current?.focus({ preventScroll: true });
-  }, []);
-
-  function restart(nextStep: Step, nextMessage = startMessages[nextStep]) {
-    setStep(nextStep);
-    setMessage(nextMessage);
-    setIsDone(false);
-    setIsDemo(false);
-    setAttempt(attempt + 1);
-  }
-
-  function showMe() {
-    restart(step, 'Watch how it goes.');
-    setIsDemo(true);
-  }
-
-  function handleProgress(progress: WritingProgress) {
-    setMessage(messageFor(progress, step));
-    if (progress.event !== 'finished') return;
-    setIsDone(true);
-    if (step === 'write') onWritten();
-  }
+  const isTracing = step === 'trace';
 
   function goOn() {
-    if (step === 'trace') {
-      restart('write');
+    if (isTracing) {
+      setStep('write');
       return;
     }
-    restart('trace');
+    setStep('trace');
     onLeave(nextLetter);
+  }
+
+  function nextLabel() {
+    if (isTracing) return 'Now write it';
+    return nextLetter ? 'Next letter' : 'All letters';
   }
 
   return (
@@ -103,7 +55,7 @@ export function Practice({
           label="What to do"
           options={steps}
           value={step}
-          onChange={(nextStep) => restart(nextStep)}
+          onChange={setStep}
         />
         <Button
           className={styles.short}
@@ -113,52 +65,31 @@ export function Practice({
           All letters
         </Button>
       </div>
-      <div className={styles.task}>
-        <div className={styles.model}>
-          <HandwrittenText className={styles.modelLetter} text={letter} />
-        </div>
-        <div className={styles.words}>
-          <h2 ref={headingRef} tabIndex={-1}>
-            {step === 'trace' ? 'Trace' : 'Write'} the letter {letter}
-          </h2>
-          <p className={styles.message} aria-live="polite">
-            {message}
-          </p>
-        </div>
-        {/* A capital is always read as the letter's name. */}
-        <SpeakButton
-          key={letter}
-          className={styles.speak}
-          text={letter.toUpperCase()}
-        />
-      </div>
-      <WritingPad
-        key={`${letter} ${attempt}`}
+      <WritingPractice
+        key={`${letter} ${step}`}
         text={letter}
-        isGuided={step === 'trace'}
-        isDemo={isDemo}
-        onProgress={handleProgress}
-        onDemoEnd={() => restart(step, 'Your turn!')}
+        isGuided={isTracing}
+        // A capital is always read as the letter's name.
+        spokenText={letter.toUpperCase()}
+        picture={
+          <HandwrittenText className={styles.modelLetter} text={letter} />
+        }
+        heading={`${isTracing ? 'Trace' : 'Write'} the letter ${letter}`}
+        startMessage={
+          isTracing
+            ? 'Follow the dashes from the yellow dot.'
+            : 'No dashes now. Start at the yellow dot.'
+        }
+        doneMessage={
+          isTracing
+            ? 'You traced it! Now try it alone.'
+            : 'You wrote it all by yourself!'
+        }
+        describeNext={({ order }) => `Nice! Now do line ${order}.`}
+        onDone={isTracing ? undefined : onWritten}
+        nextLabel={nextLabel}
+        onNext={goOn}
       />
-      <div className={styles.actions}>
-        <Button variant="outline" onClick={showMe}>
-          Show me
-        </Button>
-        <Button variant="outline" onClick={() => restart(step)}>
-          Start over
-        </Button>
-        <Button
-          className={styles.next}
-          variant={isDone ? 'yellow' : 'outline'}
-          onClick={goOn}
-        >
-          {step === 'trace'
-            ? 'Now write it'
-            : nextLetter
-              ? 'Next letter'
-              : 'All letters'}
-        </Button>
-      </div>
     </>
   );
 }

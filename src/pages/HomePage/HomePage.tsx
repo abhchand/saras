@@ -1,4 +1,5 @@
 import countries from '../../assets/collections/countries.svg?raw';
+import lettersAndWriting from '../../assets/collections/letters-and-writing.svg?raw';
 import math from '../../assets/collections/math.svg?raw';
 import planets from '../../assets/collections/planets.svg?raw';
 import usStates from '../../assets/collections/us-states.svg?raw';
@@ -52,6 +53,14 @@ export function HomePage() {
             description="Find them all around the globe"
             picture={countries}
             color="cyan"
+          />
+          <CollectionCard
+            name="Letters & Writing"
+            description="Practice your letters, then write whole words"
+            picture={lettersAndWriting}
+            color="lavender"
+            to="/letters-and-writing"
+            isWide
           />
         </div>
       </main>

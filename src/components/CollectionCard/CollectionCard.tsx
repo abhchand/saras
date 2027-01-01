@@ -8,9 +8,11 @@ interface CollectionCardProps {
   description: string;
   /** SVG markup, imported with `?raw`. */
   picture: string;
-  color: 'blue' | 'purple' | 'yellow' | 'cyan';
+  color: 'blue' | 'purple' | 'yellow' | 'cyan' | 'lavender';
   /** The collection's page. Without one, the card says "Coming soon". */
   to?: string;
+  /** Fills a whole row, with the picture at the side, where there is room. */
+  isWide?: boolean;
 }
 
 /** A big tile for one collection of things to learn. */
@@ -20,10 +22,16 @@ export function CollectionCard({
   picture,
   color,
   to,
+  isWide,
 }: CollectionCardProps) {
   return (
     <article
-      className={[styles.card, styles[color], to && styles.available]
+      className={[
+        styles.card,
+        styles[color],
+        to && styles.available,
+        isWide && styles.wide,
+      ]
         .filter(Boolean)
         .join(' ')}
     >
@@ -33,7 +41,9 @@ export function CollectionCard({
           {to ? (
             <Button
               to={to}
-              variant={color === 'yellow' ? 'purple' : 'yellow'}
+              variant={
+                color === 'yellow' || color === 'lavender' ? 'purple' : 'yellow'
+              }
               className={styles.play}
               aria-label={`Play ${name}`}
             >

@@ -13,6 +13,7 @@ export { CurvedHeader } from './CurvedHeader/CurvedHeader';
 export { Dialog } from './Dialog/Dialog';
 export { FinalScore, type Score } from './FinalScore/FinalScore';
 export { FlipCard } from './FlipCard/FlipCard';
+export { HandwrittenText } from './HandwrittenText/HandwrittenText';
 export { HintList } from './HintList/HintList';
 export { InlineSvg } from './InlineSvg/InlineSvg';
 export { Logo } from './Logo/Logo';
@@ -33,3 +34,4 @@ export {
   UsStateMap,
   type StateLook,
 } from './UsStateMap/UsStateMap';
+export { WritingPad, type WritingProgress } from './WritingPad/WritingPad';

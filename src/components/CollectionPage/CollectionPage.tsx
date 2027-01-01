@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { Badge } from '../Badge/Badge';
 import { Button } from '../Button/Button';
 import { InlineSvg } from '../InlineSvg/InlineSvg';
 import { SiteHeader } from '../SiteHeader/SiteHeader';
@@ -9,7 +10,8 @@ export interface CollectionGame {
   description: string;
   /** SVG markup, imported with `?raw`. */
   picture: string;
-  to: string;
+  /** The game's page. Without one, the game says "Coming soon". */
+  to?: string;
   /** What its button says, if not "Play". */
   action?: string;
 }
@@ -62,13 +64,17 @@ export function CollectionPage({
                   </th>
                   <td className={styles.description}>{description}</td>
                   <td className={styles.action}>
-                    <Button
-                      to={to}
-                      variant="purple"
-                      aria-label={`${action} ${name}`}
-                    >
-                      {action}
-                    </Button>
+                    {to ? (
+                      <Button
+                        to={to}
+                        variant="purple"
+                        aria-label={`${action} ${name}`}
+                      >
+                        {action}
+                      </Button>
+                    ) : (
+                      <Badge variant="outline">Coming soon</Badge>
+                    )}
                   </td>
                 </tr>
               ),

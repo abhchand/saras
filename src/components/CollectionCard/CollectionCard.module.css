@@ -27,6 +27,10 @@
   background: var(--color-cyan);
 }
 
+.lavender {
+  background: var(--color-lavender);
+}
+
 .text {
   padding: var(--space-md) var(--space-md) 0;
 }
@@ -74,6 +78,37 @@
 
 .play:focus-visible {
   outline: none;
+}
+
+/* From here the home page has two columns, so a wide card spans both. */
+@media (width >= 952px) {
+  .wide {
+    flex-direction: row;
+    grid-column: 1 / -1;
+    align-items: center;
+  }
+
+  .wide > * {
+    flex: 1;
+  }
+
+  .wide .text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    align-items: flex-start;
+    padding: var(--space-md);
+  }
+
+  /* Puts the button after the description. */
+  .wide .heading {
+    display: contents;
+  }
+
+  .wide .play {
+    order: 1;
+    margin-top: var(--space-sm);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

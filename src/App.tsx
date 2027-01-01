@@ -3,6 +3,8 @@ import { Route, Routes, useLocation } from 'react-router';
 import { SiteFooter } from './components';
 import { BasicArithmeticPage } from './pages/BasicArithmeticPage/BasicArithmeticPage';
 import { HomePage } from './pages/HomePage/HomePage';
+import { LearnTheLettersPage } from './pages/LearnTheLettersPage/LearnTheLettersPage';
+import { LettersAndWritingPage } from './pages/LettersAndWritingPage/LettersAndWritingPage';
 import { MathPage } from './pages/MathPage/MathPage';
 import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage';
 import { UsStatesPage } from './pages/UsStatesPage/UsStatesPage';
@@ -63,6 +65,14 @@ export function App() {
             <Route
               path="math/basic-arithmetic"
               element={<BasicArithmeticPage />}
+            />
+            <Route
+              path="letters-and-writing"
+              element={<LettersAndWritingPage />}
+            />
+            <Route
+              path="letters-and-writing/learn-the-letters"
+              element={<LearnTheLettersPage />}
             />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

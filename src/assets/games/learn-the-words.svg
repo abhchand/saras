@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<rect width="240" height="150" fill="#FFCB3D"/>
+<rect x="18" y="23" width="204" height="110" rx="16" fill="#23104F" opacity=".25"/>
+<rect x="18" y="18" width="204" height="110" rx="16" fill="#FBF9F4"/>
+<path d="M92 38H210M92 102H210" stroke="#4FBFD0" stroke-width="2"/>
+<path d="M92 70H210" stroke="#86E0EA" stroke-width="2" stroke-dasharray="6 5"/>
+<g transform="translate(26 42) scale(.58)">
+<path d="M81.1 42.4L97.0 50.0L81.1 57.6ZM77.4 66.6L83.2 83.2L66.6 77.4ZM57.6 81.1L50.0 97.0L42.4 81.1ZM33.4 77.4L16.8 83.2L22.6 66.6ZM18.9 57.6L3.0 50.0L18.9 42.4ZM22.6 33.4L16.8 16.8L33.4 22.6ZM42.4 18.9L50.0 3.0L57.6 18.9ZM66.6 22.6L83.2 16.8L77.4 33.4Z" fill="#F0A62B"/>
+<path d="M23 50a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z" fill="#FFCB3D"/>
+<path d="M39 47a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z" fill="#2B1458"/>
+<path d="M55 47a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z" fill="#2B1458"/>
+<path d="M40 56Q50 68 60 56Q50 62 40 56Z" fill="#2B1458"/>
+</g>
+<g transform="translate(96 38) scale(0.62)" fill="none" stroke="#2350CC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" >
+<path transform="translate(0 0)" d="M40 58C35 52 29 50 23 50C11 50 6 57 6 62C6 71 15 73 23 75C33 77 41 80 41 88C41 96 32 100 23 100C14 100 8 97 4 91"/>
+<path transform="translate(60 0)" d="M6 50V78A21 22 0 0 0 48 78V50"/>
+<path transform="translate(60 0)" d="M48 50V100"/>
+<path transform="translate(128 0)" d="M6 50V100"/>
+<path transform="translate(128 0)" d="M6 72A21 22 0 0 1 48 72V100"/>
+</g>
+</svg>

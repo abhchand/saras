@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<rect width="240" height="150" fill="#86E0EA"/>
+<rect x="18" y="23" width="204" height="110" rx="16" fill="#23104F" opacity=".25"/>
+<rect x="18" y="18" width="204" height="110" rx="16" fill="#FBF9F4"/>
+<path d="M30 33H210M30 113H210" stroke="#4FBFD0" stroke-width="2"/>
+<path d="M30 73H210" stroke="#86E0EA" stroke-width="2" stroke-dasharray="6 5"/>
+<g transform="translate(40 33) scale(0.8)" fill="none" stroke="#2350CC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" >
+<path transform="translate(0 0)" d="M40 0L4 100"/>
+<path transform="translate(0 0)" d="M40 0L76 100"/>
+<path transform="translate(0 0)" d="M17 64H63"/>
+</g>
+<g transform="translate(138 33) scale(0.8)" fill="none" stroke="#E3DAF6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" >
+<path transform="translate(0 0)" d="M6 0V100"/>
+<path transform="translate(0 0)" d="M6 0H30A24 24 0 0 1 30 48H6"/>
+<path transform="translate(0 0)" d="M6 48H32A26 26 0 0 1 32 100H6"/>
+</g>
+<g transform="translate(138 33) scale(0.8)" fill="none" stroke="#3A1A78" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7">
+<path transform="translate(0 0)" d="M6 0V100"/>
+<path transform="translate(0 0)" d="M6 0H30A24 24 0 0 1 30 48H6"/>
+<path transform="translate(0 0)" d="M6 48H32A26 26 0 0 1 32 100H6"/>
+</g>
+<circle cx="142.800" cy="33" r="9" fill="#FFCB3D" stroke="#3A1A78" stroke-width="2"/>
+<text x="142.800" y="37.200" text-anchor="middle" font-family="'Baloo 2 Variable', sans-serif" font-weight="800" font-size="12" fill="#2B1458">1</text>
+</svg>

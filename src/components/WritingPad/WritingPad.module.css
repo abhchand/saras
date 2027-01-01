@@ -1,0 +1,81 @@
+/* Strokes are in the letters' own units, so they grow with the paper. */
+.pad {
+  display: block;
+  width: 100%;
+  height: clamp(250px, 40vw, 340px);
+  background: var(--color-paper);
+  border: var(--size-border) solid var(--color-border);
+  border-radius: var(--radius-panel);
+  cursor: crosshair;
+  user-select: none;
+
+  /* A finger on the paper writes, rather than scrolling the page. */
+  touch-action: none;
+}
+
+.pad path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.topLine,
+.middleLine {
+  stroke: var(--color-cyan);
+  stroke-width: 2px;
+}
+
+.pad .middleLine {
+  stroke-dasharray: 9 8;
+  stroke-linecap: butt;
+}
+
+.baseLine {
+  stroke: var(--color-cyan-dark);
+  stroke-width: 3px;
+}
+
+.guide {
+  stroke: var(--color-lavender);
+  stroke-width: 20px;
+}
+
+.dashes {
+  stroke: var(--color-purple);
+  stroke-dasharray: 1 7;
+  stroke-width: 2.5px;
+}
+
+.ink {
+  stroke: var(--color-blue);
+  stroke-width: 11px;
+}
+
+.demo {
+  stroke: var(--color-purple);
+  stroke-width: 11px;
+}
+
+.arrow {
+  stroke: var(--color-purple);
+  stroke-width: 4px;
+}
+
+.arrowEdge {
+  stroke: var(--color-paper);
+  stroke-width: 9px;
+}
+
+.dot {
+  fill: var(--color-yellow);
+  stroke: var(--color-purple);
+  stroke-width: 2px;
+}
+
+.order {
+  font-weight: var(--font-weight-heading);
+  font-size: 13px;
+  font-family: var(--font-family-heading);
+  fill: var(--color-text);
+  text-anchor: middle;
+}

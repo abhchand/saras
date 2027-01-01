@@ -1,0 +1,133 @@
+.title {
+  padding-top: var(--space-sm);
+  font-size: var(--font-size-xl);
+}
+
+.main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-md) var(--space-lg);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.letters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(clamp(56px, 8vw, 80px), 1fr));
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.letter {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 72px;
+  padding: 0;
+  color: var(--color-text);
+  background: var(--color-lavender);
+  border: 0;
+  border-radius: var(--radius-key);
+  cursor: pointer;
+}
+
+.letter:hover {
+  background: var(--color-cyan);
+}
+
+.written,
+.written:hover {
+  background: var(--color-yellow);
+}
+
+.tileLetter {
+  max-width: 76%;
+  height: 52px;
+}
+
+.tick {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 24px;
+  fill: var(--color-correct);
+}
+
+.tick path {
+  fill: none;
+  stroke: var(--color-off-white);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 5px;
+}
+
+.bar > .short {
+  padding: 0 1rem;
+}
+
+.task {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin: 1.25rem 0 1rem;
+}
+
+.model {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  background: var(--color-lavender);
+  border-radius: var(--radius-panel);
+}
+
+.modelLetter {
+  max-width: 64px;
+  height: 60px;
+}
+
+.words {
+  flex: 1;
+  min-width: 0;
+}
+
+.words h2:focus {
+  outline: none;
+}
+
+/* Always two lines tall, so the paper doesn't move while someone is writing. */
+.message {
+  min-height: calc(2em * var(--line-height-body));
+  margin-top: calc(var(--space-xs) / 2);
+  font-size: var(--font-size-sm);
+}
+
+.task > .speak {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-key);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: 1rem;
+}
+
+.actions > * {
+  flex: 1 1 140px;
+  padding: 0 var(--space-sm);
+}
+
+.actions > .next {
+  flex-basis: 200px;
+}

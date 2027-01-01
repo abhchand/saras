@@ -1,0 +1,4 @@
+/* The picture is drawn for a lavender card, so it needs a darker edge on blue. */
+.hero {
+  --paper-shade: var(--color-blue-dark);
+}

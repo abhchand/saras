@@ -43,11 +43,11 @@ describe('letter strokes', () => {
 describe('layOut', () => {
   it('numbers the strokes within each letter and sets letters side by side', () => {
     const { strokes, width } = layOut('it');
-    expect(strokes.map(({ x, order }) => [x, order])).toEqual([
-      [0, 1],
-      [0, 2],
-      [30, 1],
-      [30, 2],
+    expect(strokes.map(({ letter, x, order }) => [letter, x, order])).toEqual([
+      ['i', 0, 1],
+      ['i', 0, 2],
+      ['t', 30, 1],
+      ['t', 30, 2],
     ]);
     expect(width).toBe(72);
   });

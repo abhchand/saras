@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M34 6H66V50L82 66Q90 78 80 88Q70 96 58 88L36 68Q34 64 34 58Z" fill="#FBF9F4"/>
+<path d="M34 6H66V16H34Z" fill="#2350CC"/>
+<path d="M34 24H66V32H34Z" fill="#D64545"/>
+<path d="M34 40H66V48H34Z" fill="#D64545"/>
+<path d="M70 91Q60 82 72 66L76 60L82 66Q90 78 80 88Q76 91 70 91Z" fill="#2350CC"/>
+<path d="M34 58L50 54Q54 68 46 77L36 68Q34 64 34 58Z" fill="#2350CC"/>
+</svg>

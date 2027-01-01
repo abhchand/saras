@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M4 29H14M86 29H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 36H14M86 36H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 43H14M86 43H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 50H14M86 50H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 57H14M86 57H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 64H14M86 64H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 71H14M86 71H96" fill="none" stroke="#F0A62B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="12" y="24" width="76" height="52" rx="3" fill="#D64545"/>
+<rect x="19" y="31" width="62" height="38" fill="none" stroke="#FFCB3D" stroke-width="3.4"/>
+<path d="M50 36L66 50L50 64L34 50Z" fill="#2350CC"/>
+<path d="M50 43L58 50L50 57L42 50Z" fill="#FFCB3D"/>
+</svg>

@@ -13,6 +13,8 @@ export interface Stroke {
   x: number;
   /** Its place in the letter's writing order, from 1. */
   order: number;
+  /** The letter it belongs to. */
+  letter: string;
 }
 
 /** The writing lines: tall letters touch the top, and tails hang below 100. */
@@ -26,13 +28,13 @@ const letters: Partial<Record<string, { width: number; strokes: string[] }>> =
 export function layOut(text: string) {
   let x = 0;
   const strokes: Stroke[] = [];
-  for (const character of text) {
-    const letter = letters[character];
-    if (!letter) throw new Error(`No strokes for "${character}"`);
-    for (const [index, d] of letter.strokes.entries()) {
-      strokes.push({ d, x, order: index + 1 });
+  for (const letter of text) {
+    const shape = letters[letter];
+    if (!shape) throw new Error(`No strokes for "${letter}"`);
+    for (const [index, d] of shape.strokes.entries()) {
+      strokes.push({ d, x, order: index + 1, letter });
     }
-    x += letter.width + LETTER_GAP;
+    x += shape.width + LETTER_GAP;
   }
   return { strokes, width: Math.max(0, x - LETTER_GAP) };
 }

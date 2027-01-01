@@ -1,0 +1,17 @@
+{
+  "easy": [
+    "cat", "dog", "pig", "cow", "hen", "fox", "bat", "bee", "ant", "owl", "egg",
+    "pie", "jam", "nut", "bun", "pea", "sun", "web", "log", "ice", "hat", "cup",
+    "bus", "car", "van", "jet", "bed", "box", "bag", "key", "pen", "pan", "pot",
+    "jar", "fan", "map", "net", "bib", "tie", "mop", "rug", "saw", "tub", "hut",
+    "gem", "eye", "ear", "leg", "toe", "arm", "zap"
+  ],
+  "hard": [
+    "fish", "bear", "bird", "duck", "frog", "goat", "lion", "crab", "deer",
+    "cake", "corn", "milk", "pear", "soup", "kiwi", "moon", "star", "rain",
+    "snow", "rose", "tree", "leaf", "nest", "ball", "bell", "book", "door",
+    "drum", "kite", "lamp", "flag", "fork", "bowl", "lock", "coin", "tent",
+    "vase", "sofa", "sock", "shoe", "coat", "ring", "boat", "bike", "taxi",
+    "sled", "hand", "foot", "nose", "king", "quiz"
+  ]
+}
